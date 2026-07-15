@@ -1,0 +1,8 @@
+PROJECT_NAME = "June Retail BI Platform"
+VERSION = "1.0.0"
+COMPANY = "June Retail"
+COUNTRY = "Argentina"
+
+DEFAULT_CURRENCY = "ARS"
+DEFAULT_LANGUAGE = "es"
+CURRENT_YEAR = 2026

@@ -1,0 +1,3 @@
+fx_id,currency,rate_to_ars,effective_date,status
+FX001,USD,1250,2026-06-25,Activa
+FX002,ARS,1,2026-06-25,Activa

@@ -1,0 +1,501 @@
+customer_id,first_name,last_name,full_name,gender,birth_date,age,email,phone,city,province,customer_segment,loyalty_level,registration_date,status
+CUS000001,Juan,Silva,Juan Silva,Male,1976-04-03,50,juan.silva001@gmail.com,+54 9 351 2458591,Córdoba,Córdoba,Retail,Bronze,2023-05-17,Activo
+CUS000002,Daniela,Benítez,Daniela Benítez,Female,2005-08-03,20,daniela.benitez002@yahoo.com.ar,+54 9 353 4698379,Villa María,Córdoba,Retail,Bronze,2022-02-24,Activo
+CUS000003,Mateo,Ortiz,Mateo Ortiz,Male,1989-06-30,37,mateo.ortiz003@hotmail.com,+54 9 351 6647119,Córdoba,Córdoba,Retail,Bronze,2023-11-28,Activo
+CUS000004,Florencia,Castro,Florencia Castro,Female,1975-04-24,51,florencia.castro004@yahoo.com.ar,+54 9 351 9996414,Córdoba,Córdoba,Retail,Gold,2026-07-11,Activo
+CUS000005,Gabriela,Suárez,Gabriela Suárez,Female,2007-01-26,19,gabriela.suarez005@gmail.com,+54 9 358 1768805,Río Cuarto,Córdoba,Retail,Silver,2024-01-11,Activo
+CUS000006,Tomás,López,Tomás López,Male,1985-09-06,40,tomas.lopez006@outlook.com,+54 9 353 3728882,Villa María,Córdoba,Retail,Bronze,2023-07-24,Activo
+CUS000007,Sofía,Castro,Sofía Castro,Female,1966-12-07,59,sofia.castro007@hotmail.com,+54 9 3564 8755439,San Francisco,Córdoba,Retail,Platinum,2024-12-29,Activo
+CUS000008,Alejandro,Sánchez,Alejandro Sánchez,Male,1980-09-03,45,alejandro.sanchez008@hotmail.com,+54 9 3541 1538552,Villa Carlos Paz,Córdoba,Retail,Bronze,2026-04-23,Activo
+CUS000009,Natalia,Ortiz,Natalia Ortiz,Female,1979-10-24,46,natalia.ortiz009@yahoo.com.ar,+54 9 358 8698256,Río Cuarto,Córdoba,Retail,Bronze,2023-03-12,Activo
+CUS000010,Alejandro,Romero,Alejandro Romero,Male,2004-01-10,22,alejandro.romero010@yahoo.com.ar,+54 9 3547 7073292,Alta Gracia,Córdoba,Retail,Platinum,2024-05-27,Activo
+CUS000011,Sofía,Vega,Sofía Vega,Female,1955-10-22,70,sofia.vega011@hotmail.com,+54 9 351 8082668,Córdoba,Córdoba,Retail,Bronze,2022-08-13,Activo
+CUS000012,Gonzalo,Benítez,Gonzalo Benítez,Male,1974-02-19,52,gonzalo.benitez012@gmail.com,+54 9 3547 2921859,Alta Gracia,Córdoba,Retail,Bronze,2025-02-07,Activo
+CUS000013,Paula,López,Paula López,Female,1977-11-29,48,paula.lopez013@gmail.com,+54 9 351 5418934,Córdoba,Córdoba,Wholesale,Silver,2024-06-09,Activo
+CUS000014,Valentina,Suárez,Valentina Suárez,Female,1978-05-10,48,valentina.suarez014@hotmail.com,+54 9 353 3564217,Villa María,Córdoba,Retail,Bronze,2025-08-01,Activo
+CUS000015,Manuel,González,Manuel González,Male,2005-04-25,21,manuel.gonzalez015@gmail.com,+54 9 353 7089806,Villa María,Córdoba,Business,Gold,2023-10-26,Activo
+CUS000016,Ana,Sánchez,Ana Sánchez,Female,2002-06-25,24,ana.sanchez016@yahoo.com.ar,+54 9 351 2161193,Córdoba,Córdoba,Wholesale,Bronze,2022-06-11,Activo
+CUS000017,Micaela,Medina,Micaela Medina,Female,1966-05-24,60,micaela.medina017@yahoo.com.ar,+54 9 353 4553384,Villa María,Córdoba,Business,Silver,2023-06-27,Activo
+CUS000018,Facundo,Torres,Facundo Torres,Male,1985-01-30,41,facundo.torres018@yahoo.com.ar,+54 9 3547 3030113,Alta Gracia,Córdoba,Retail,Bronze,2024-06-16,Activo
+CUS000019,Romina,Sánchez,Romina Sánchez,Female,2004-05-16,22,romina.sanchez019@gmail.com,+54 9 351 4841005,Córdoba,Córdoba,Retail,Bronze,2023-03-28,Activo
+CUS000020,Agustina,Sánchez,Agustina Sánchez,Female,1976-07-25,49,agustina.sanchez020@hotmail.com,+54 9 353 8930103,Villa María,Córdoba,Retail,Bronze,2025-10-02,Activo
+CUS000021,Valentina,López,Valentina López,Female,1990-04-02,36,valentina.lopez021@yahoo.com.ar,+54 9 351 1908841,Córdoba,Córdoba,Retail,Platinum,2023-12-27,Activo
+CUS000022,Julieta,Silva,Julieta Silva,Female,1982-01-08,44,julieta.silva022@hotmail.com,+54 9 3547 4214348,Alta Gracia,Córdoba,Retail,Bronze,2026-06-28,Activo
+CUS000023,Carolina,Flores,Carolina Flores,Female,1973-12-28,52,carolina.flores023@gmail.com,+54 9 351 1848731,Córdoba,Córdoba,Retail,Bronze,2022-06-04,Activo
+CUS000024,Sofía,Vega,Sofía Vega,Female,1972-10-14,53,sofia.vega024@yahoo.com.ar,+54 9 351 4586084,Córdoba,Córdoba,Business,Gold,2022-12-07,Activo
+CUS000025,María,Torres,María Torres,Female,1975-05-17,51,maria.torres025@outlook.com,+54 9 3541 8096887,Villa Carlos Paz,Córdoba,Retail,Silver,2026-05-25,Activo
+CUS000026,Sebastián,Martínez,Sebastián Martínez,Male,1968-08-13,57,sebastian.martinez026@gmail.com,+54 9 351 2022698,Córdoba,Córdoba,Retail,Bronze,2023-08-31,Activo
+CUS000027,Manuel,Benítez,Manuel Benítez,Male,1965-09-14,60,manuel.benitez027@gmail.com,+54 9 3525 4117625,Jesús María,Córdoba,Retail,Bronze,2022-04-27,Activo
+CUS000028,Federico,López,Federico López,Male,2002-09-09,23,federico.lopez028@gmail.com,+54 9 358 2375453,Río Cuarto,Córdoba,Retail,Silver,2023-05-20,Activo
+CUS000029,Franco,Gómez,Franco Gómez,Male,1979-10-08,46,franco.gomez029@hotmail.com,+54 9 351 6033115,Córdoba,Córdoba,Retail,Gold,2023-05-04,Activo
+CUS000030,Juan,Flores,Juan Flores,Male,2007-04-23,19,juan.flores030@gmail.com,+54 9 3543 4576135,Villa Allende,Córdoba,Retail,Bronze,2025-02-27,Activo
+CUS000031,Sofía,Sánchez,Sofía Sánchez,Female,1984-09-24,41,sofia.sanchez031@outlook.com,+54 9 351 9874152,Córdoba,Córdoba,Retail,Silver,2023-08-07,Activo
+CUS000032,Valentina,Martínez,Valentina Martínez,Female,1975-04-23,51,valentina.martinez032@hotmail.com,+54 9 3547 5569244,Alta Gracia,Córdoba,Retail,Bronze,2022-08-25,Activo
+CUS000033,Carolina,Benítez,Carolina Benítez,Female,1995-05-30,31,carolina.benitez033@gmail.com,+54 9 3547 2548511,Alta Gracia,Córdoba,Retail,Gold,2023-05-30,Activo
+CUS000034,Paula,Vega,Paula Vega,Female,1963-04-26,63,paula.vega034@hotmail.com,+54 9 3543 8412769,Villa Allende,Córdoba,Retail,Bronze,2025-07-28,Activo
+CUS000035,Sofía,Ortiz,Sofía Ortiz,Female,1964-12-14,61,sofia.ortiz035@outlook.com,+54 9 351 3484601,Córdoba,Córdoba,Retail,Bronze,2025-01-22,Activo
+CUS000036,Ana,Ruiz,Ana Ruiz,Female,1970-06-05,56,ana.ruiz036@gmail.com,+54 9 351 6933742,Córdoba,Córdoba,Retail,Gold,2025-10-28,Activo
+CUS000037,Laura,Silva,Laura Silva,Female,1965-06-12,61,laura.silva037@hotmail.com,+54 9 3547 7917152,Alta Gracia,Córdoba,Retail,Silver,2023-04-30,Activo
+CUS000038,Victoria,Molina,Victoria Molina,Female,1973-11-04,52,victoria.molina038@gmail.com,+54 9 351 7417985,Córdoba,Córdoba,Business,Gold,2023-07-01,Activo
+CUS000039,Antonella,Ruiz,Antonella Ruiz,Female,1978-12-17,47,antonella.ruiz039@hotmail.com,+54 9 3547 1397023,Alta Gracia,Córdoba,Retail,Bronze,2026-06-17,Activo
+CUS000040,Sofía,Vega,Sofía Vega,Female,1976-08-15,49,sofia.vega040@yahoo.com.ar,+54 9 358 9996207,Río Cuarto,Córdoba,Retail,Bronze,2023-12-21,Activo
+CUS000041,Franco,Pérez,Franco Pérez,Male,2003-09-01,22,franco.perez041@yahoo.com.ar,+54 9 351 6799667,Córdoba,Córdoba,Retail,Bronze,2023-06-28,Activo
+CUS000042,Manuel,López,Manuel López,Male,1986-02-20,40,manuel.lopez042@gmail.com,+54 9 351 8315831,Córdoba,Córdoba,Retail,Gold,2025-03-26,Activo
+CUS000043,Joaquín,Ruiz,Joaquín Ruiz,Male,1990-04-10,36,joaquin.ruiz043@outlook.com,+54 9 3525 6266630,Jesús María,Córdoba,Retail,Bronze,2022-05-24,Activo
+CUS000044,Manuel,Díaz,Manuel Díaz,Male,1988-03-21,38,manuel.diaz044@outlook.com,+54 9 351 3135534,Córdoba,Córdoba,Retail,Silver,2023-10-31,Activo
+CUS000045,Lucía,Castro,Lucía Castro,Female,2002-08-21,23,lucia.castro045@gmail.com,+54 9 351 6098175,Córdoba,Córdoba,Retail,Bronze,2023-09-09,Activo
+CUS000046,Diego,Flores,Diego Flores,Male,1991-03-20,35,diego.flores046@yahoo.com.ar,+54 9 358 3846949,Río Cuarto,Córdoba,Retail,Bronze,2024-06-24,Activo
+CUS000047,Leandro,Álvarez,Leandro Álvarez,Male,1959-12-17,66,leandro.alvarez047@outlook.com,+54 9 351 4768844,Córdoba,Córdoba,Retail,Bronze,2026-03-19,Activo
+CUS000048,Micaela,Castro,Micaela Castro,Female,1958-02-11,68,micaela.castro048@hotmail.com,+54 9 351 7442089,Córdoba,Córdoba,Retail,Bronze,2024-07-21,Activo
+CUS000049,Juan,Vega,Juan Vega,Male,1961-02-21,65,juan.vega049@hotmail.com,+54 9 351 9689889,Córdoba,Córdoba,Retail,Silver,2026-05-14,Activo
+CUS000050,Nicolás,Flores,Nicolás Flores,Male,1963-07-18,62,nicolas.flores050@outlook.com,+54 9 353 8425149,Villa María,Córdoba,Retail,Silver,2026-06-30,Activo
+CUS000051,Romina,Flores,Romina Flores,Female,1965-11-10,60,romina.flores051@yahoo.com.ar,+54 9 3547 5348512,Alta Gracia,Córdoba,Retail,Gold,2026-03-04,Activo
+CUS000052,Agustina,Acosta,Agustina Acosta,Female,2007-10-23,18,agustina.acosta052@gmail.com,+54 9 351 5793722,Córdoba,Córdoba,Retail,Bronze,2023-05-05,Activo
+CUS000053,Lucas,Martínez,Lucas Martínez,Male,1965-02-10,61,lucas.martinez053@hotmail.com,+54 9 351 4589533,Córdoba,Córdoba,Retail,Bronze,2023-04-19,Activo
+CUS000054,Andrés,Rodríguez,Andrés Rodríguez,Male,1970-02-19,56,andres.rodriguez054@gmail.com,+54 9 351 7381734,Córdoba,Córdoba,Retail,Gold,2024-05-10,Activo
+CUS000055,Julieta,Ramírez,Julieta Ramírez,Female,1999-11-13,26,julieta.ramirez055@hotmail.com,+54 9 3564 9191131,San Francisco,Córdoba,Retail,Bronze,2026-03-11,Activo
+CUS000056,Paula,Molina,Paula Molina,Female,1987-11-08,38,paula.molina056@yahoo.com.ar,+54 9 351 3141239,Córdoba,Córdoba,Wholesale,Bronze,2026-01-23,Activo
+CUS000057,Matías,Herrera,Matías Herrera,Male,1954-01-05,72,matias.herrera057@hotmail.com,+54 9 358 8746014,Río Cuarto,Córdoba,Retail,Bronze,2022-06-21,Activo
+CUS000058,Antonella,Álvarez,Antonella Álvarez,Female,1981-11-10,44,antonella.alvarez058@outlook.com,+54 9 3547 8072684,Alta Gracia,Córdoba,Retail,Bronze,2026-04-08,Activo
+CUS000059,Romina,Rodríguez,Romina Rodríguez,Female,1982-12-23,43,romina.rodriguez059@gmail.com,+54 9 358 1520596,Río Cuarto,Córdoba,Wholesale,Bronze,2023-04-05,Activo
+CUS000060,Camila,Sánchez,Camila Sánchez,Female,1962-11-27,63,camila.sanchez060@hotmail.com,+54 9 358 8801975,Río Cuarto,Córdoba,Retail,Silver,2024-08-27,Activo
+CUS000061,Laura,Silva,Laura Silva,Female,1961-11-09,64,laura.silva061@outlook.com,+54 9 3541 2813596,Villa Carlos Paz,Córdoba,Retail,Gold,2026-05-12,Activo
+CUS000062,Federico,Torres,Federico Torres,Male,1969-05-16,57,federico.torres062@hotmail.com,+54 9 358 2709620,Río Cuarto,Córdoba,Retail,Bronze,2022-06-05,Activo
+CUS000063,Nicolás,Herrera,Nicolás Herrera,Male,1955-04-07,71,nicolas.herrera063@outlook.com,+54 9 353 2156902,Villa María,Córdoba,Retail,Bronze,2023-12-13,Activo
+CUS000064,Sebastián,López,Sebastián López,Male,1990-06-22,36,sebastian.lopez064@yahoo.com.ar,+54 9 358 3566765,Río Cuarto,Córdoba,Retail,Silver,2024-01-12,Activo
+CUS000065,Franco,Castro,Franco Castro,Male,1999-11-11,26,franco.castro065@yahoo.com.ar,+54 9 353 5502929,Villa María,Córdoba,Retail,Bronze,2026-05-06,Activo
+CUS000066,Franco,Flores,Franco Flores,Male,1973-06-16,53,franco.flores066@yahoo.com.ar,+54 9 353 6643798,Villa María,Córdoba,Retail,Gold,2026-03-17,Activo
+CUS000067,Martina,Ruiz,Martina Ruiz,Female,1974-10-04,51,martina.ruiz067@outlook.com,+54 9 351 1170307,Córdoba,Córdoba,Retail,Bronze,2023-11-29,Activo
+CUS000068,Victoria,Acosta,Victoria Acosta,Female,2001-05-22,25,victoria.acosta068@yahoo.com.ar,+54 9 351 9234615,Córdoba,Córdoba,Retail,Bronze,2026-04-02,Activo
+CUS000069,Julieta,Ortiz,Julieta Ortiz,Female,1973-05-29,53,julieta.ortiz069@outlook.com,+54 9 358 8939993,Río Cuarto,Córdoba,Retail,Bronze,2023-09-20,Activo
+CUS000070,Alejandro,Álvarez,Alejandro Álvarez,Male,1983-02-22,43,alejandro.alvarez070@outlook.com,+54 9 353 5217853,Villa María,Córdoba,Retail,Silver,2025-12-10,Activo
+CUS000071,Romina,Vega,Romina Vega,Female,1968-03-10,58,romina.vega071@yahoo.com.ar,+54 9 351 5638893,Córdoba,Córdoba,Retail,Platinum,2023-01-28,Activo
+CUS000072,Facundo,López,Facundo López,Male,1968-12-29,57,facundo.lopez072@hotmail.com,+54 9 351 6071208,Córdoba,Córdoba,Retail,Bronze,2023-08-30,Activo
+CUS000073,Ana,Medina,Ana Medina,Female,1977-10-15,48,ana.medina073@yahoo.com.ar,+54 9 3525 2721135,Jesús María,Córdoba,Business,Silver,2025-11-29,Activo
+CUS000074,Antonella,Álvarez,Antonella Álvarez,Female,1968-02-14,58,antonella.alvarez074@yahoo.com.ar,+54 9 351 2914064,Córdoba,Córdoba,Business,Bronze,2022-04-16,Activo
+CUS000075,Ana,Martínez,Ana Martínez,Female,1964-12-18,61,ana.martinez075@gmail.com,+54 9 3525 5163953,Jesús María,Córdoba,Retail,Silver,2025-02-26,Activo
+CUS000076,Leandro,Sánchez,Leandro Sánchez,Male,1998-06-18,28,leandro.sanchez076@yahoo.com.ar,+54 9 353 5988757,Villa María,Córdoba,Business,Platinum,2024-02-19,Activo
+CUS000077,Laura,Rodríguez,Laura Rodríguez,Female,2006-04-10,20,laura.rodriguez077@hotmail.com,+54 9 351 4540415,Córdoba,Córdoba,Retail,Bronze,2026-02-24,Activo
+CUS000078,Romina,Fernández,Romina Fernández,Female,1965-08-16,60,romina.fernandez078@yahoo.com.ar,+54 9 351 5886520,Córdoba,Córdoba,Retail,Bronze,2022-01-06,Activo
+CUS000079,Antonella,Fernández,Antonella Fernández,Female,1972-07-09,54,antonella.fernandez079@hotmail.com,+54 9 3541 8132648,Villa Carlos Paz,Córdoba,Retail,Bronze,2023-06-26,Activo
+CUS000080,Carolina,Martínez,Carolina Martínez,Female,1957-12-26,68,carolina.martinez080@outlook.com,+54 9 351 5842082,Córdoba,Córdoba,Retail,Bronze,2022-05-03,Activo
+CUS000081,Julieta,Romero,Julieta Romero,Female,1996-06-24,30,julieta.romero081@gmail.com,+54 9 353 1668752,Villa María,Córdoba,Business,Silver,2025-01-10,Activo
+CUS000082,Juan,Fernández,Juan Fernández,Male,1972-02-13,54,juan.fernandez082@gmail.com,+54 9 3541 5521644,Villa Carlos Paz,Córdoba,Retail,Silver,2025-10-12,Activo
+CUS000083,Agustina,Suárez,Agustina Suárez,Female,1991-04-03,35,agustina.suarez083@yahoo.com.ar,+54 9 351 9249789,Córdoba,Córdoba,Wholesale,Bronze,2023-07-24,Activo
+CUS000084,Paula,Molina,Paula Molina,Female,1960-12-18,65,paula.molina084@yahoo.com.ar,+54 9 351 5835492,Córdoba,Córdoba,Retail,Bronze,2022-11-26,Activo
+CUS000085,Martín,Flores,Martín Flores,Male,1959-06-25,67,martin.flores085@gmail.com,+54 9 351 7780932,Córdoba,Córdoba,Business,Gold,2023-10-07,Activo
+CUS000086,Romina,Flores,Romina Flores,Female,1988-08-27,37,romina.flores086@outlook.com,+54 9 351 9363326,Córdoba,Córdoba,Retail,Silver,2022-04-22,Activo
+CUS000087,Romina,Martínez,Romina Martínez,Female,1977-06-03,49,romina.martinez087@yahoo.com.ar,+54 9 3547 3037191,Alta Gracia,Córdoba,Retail,Silver,2024-06-16,Activo
+CUS000088,Mateo,Díaz,Mateo Díaz,Male,2000-12-30,25,mateo.diaz088@gmail.com,+54 9 353 4769851,Villa María,Córdoba,Wholesale,Gold,2022-01-29,Activo
+CUS000089,Valentina,Suárez,Valentina Suárez,Female,1965-05-24,61,valentina.suarez089@outlook.com,+54 9 3525 9537455,Jesús María,Córdoba,Retail,Bronze,2024-10-17,Activo
+CUS000090,Micaela,Sánchez,Micaela Sánchez,Female,1992-07-23,33,micaela.sanchez090@hotmail.com,+54 9 351 9526867,Córdoba,Córdoba,Retail,Bronze,2025-02-02,Activo
+CUS000091,Victoria,Álvarez,Victoria Álvarez,Female,1997-02-17,29,victoria.alvarez091@outlook.com,+54 9 3541 6008935,Villa Carlos Paz,Córdoba,Business,Silver,2023-07-02,Activo
+CUS000092,Santiago,Flores,Santiago Flores,Male,1999-11-25,26,santiago.flores092@yahoo.com.ar,+54 9 351 8639414,Córdoba,Córdoba,Business,Gold,2024-09-18,Activo
+CUS000093,Tomás,Herrera,Tomás Herrera,Male,1985-12-09,40,tomas.herrera093@yahoo.com.ar,+54 9 3541 1732280,Villa Carlos Paz,Córdoba,Retail,Bronze,2023-04-24,Activo
+CUS000094,Federico,Torres,Federico Torres,Male,1965-03-24,61,federico.torres094@hotmail.com,+54 9 3525 9427047,Jesús María,Córdoba,Wholesale,Bronze,2024-10-11,Activo
+CUS000095,Antonella,López,Antonella López,Female,1998-10-07,27,antonella.lopez095@hotmail.com,+54 9 351 7878299,Córdoba,Córdoba,Business,Platinum,2024-07-24,Activo
+CUS000096,Carolina,Álvarez,Carolina Álvarez,Female,2007-06-30,19,carolina.alvarez096@gmail.com,+54 9 351 6512415,Córdoba,Córdoba,Business,Gold,2025-11-19,Activo
+CUS000097,Paula,Suárez,Paula Suárez,Female,1995-05-11,31,paula.suarez097@gmail.com,+54 9 351 4938791,Córdoba,Córdoba,Retail,Gold,2025-01-13,Activo
+CUS000098,Lucas,Ramírez,Lucas Ramírez,Male,1960-05-30,66,lucas.ramirez098@gmail.com,+54 9 358 8443690,Río Cuarto,Córdoba,Retail,Bronze,2026-04-07,Activo
+CUS000099,Paula,Rodríguez,Paula Rodríguez,Female,1977-11-25,48,paula.rodriguez099@hotmail.com,+54 9 351 5096953,Córdoba,Córdoba,Retail,Silver,2024-01-05,Activo
+CUS000100,Mateo,Pérez,Mateo Pérez,Male,1958-08-31,67,mateo.perez100@hotmail.com,+54 9 3547 9349470,Alta Gracia,Córdoba,Business,Bronze,2025-06-02,Activo
+CUS000101,Carolina,Flores,Carolina Flores,Female,1974-06-27,52,carolina.flores101@yahoo.com.ar,+54 9 351 5825658,Córdoba,Córdoba,Retail,Bronze,2025-09-27,Activo
+CUS000102,Florencia,Herrera,Florencia Herrera,Female,1978-06-02,48,florencia.herrera102@outlook.com,+54 9 3525 8664433,Jesús María,Córdoba,Business,Bronze,2025-08-01,Activo
+CUS000103,Micaela,López,Micaela López,Female,1972-11-10,53,micaela.lopez103@outlook.com,+54 9 358 5953150,Río Cuarto,Córdoba,Retail,Gold,2024-02-21,Activo
+CUS000104,María,Herrera,María Herrera,Female,1955-12-25,70,maria.herrera104@outlook.com,+54 9 3564 4860745,San Francisco,Córdoba,Retail,Bronze,2025-05-26,Activo
+CUS000105,Leandro,Romero,Leandro Romero,Male,1963-11-07,62,leandro.romero105@gmail.com,+54 9 351 6183033,Córdoba,Córdoba,Retail,Bronze,2025-07-10,Activo
+CUS000106,Camila,Fernández,Camila Fernández,Female,1978-01-21,48,camila.fernandez106@hotmail.com,+54 9 3564 4368777,San Francisco,Córdoba,Retail,Bronze,2023-11-01,Activo
+CUS000107,Manuel,Benítez,Manuel Benítez,Male,1976-01-12,50,manuel.benitez107@yahoo.com.ar,+54 9 351 5951651,Córdoba,Córdoba,Retail,Bronze,2022-12-03,Activo
+CUS000108,Sofía,Martínez,Sofía Martínez,Female,1971-10-27,54,sofia.martinez108@yahoo.com.ar,+54 9 3564 7136687,San Francisco,Córdoba,Retail,Bronze,2025-10-17,Activo
+CUS000109,Valentina,Flores,Valentina Flores,Female,1984-08-24,41,valentina.flores109@outlook.com,+54 9 3564 7392547,San Francisco,Córdoba,Business,Gold,2025-10-09,Activo
+CUS000110,Daniela,Acosta,Daniela Acosta,Female,1953-10-29,72,daniela.acosta110@outlook.com,+54 9 3547 4713925,Alta Gracia,Córdoba,Retail,Silver,2025-06-22,Activo
+CUS000111,Gabriela,Suárez,Gabriela Suárez,Female,1988-03-18,38,gabriela.suarez111@gmail.com,+54 9 351 6106390,Córdoba,Córdoba,Wholesale,Bronze,2022-08-27,Activo
+CUS000112,Romina,Martínez,Romina Martínez,Female,1986-06-13,40,romina.martinez112@yahoo.com.ar,+54 9 351 3592464,Córdoba,Córdoba,Business,Silver,2024-07-18,Activo
+CUS000113,Leandro,Ramírez,Leandro Ramírez,Male,1976-09-04,49,leandro.ramirez113@hotmail.com,+54 9 3564 8438733,San Francisco,Córdoba,Retail,Bronze,2022-03-09,Activo
+CUS000114,Florencia,Medina,Florencia Medina,Female,1983-10-05,42,florencia.medina114@hotmail.com,+54 9 351 3049499,Córdoba,Córdoba,Wholesale,Gold,2022-05-05,Activo
+CUS000115,Martina,Suárez,Martina Suárez,Female,2005-02-25,21,martina.suarez115@outlook.com,+54 9 351 5086407,Córdoba,Córdoba,Wholesale,Silver,2022-02-13,Activo
+CUS000116,Romina,Gómez,Romina Gómez,Female,2004-03-09,22,romina.gomez116@hotmail.com,+54 9 3541 6512314,Villa Carlos Paz,Córdoba,Retail,Silver,2023-03-19,Activo
+CUS000117,Franco,Martínez,Franco Martínez,Male,1963-03-30,63,franco.martinez117@hotmail.com,+54 9 351 2844258,Córdoba,Córdoba,Retail,Bronze,2025-01-11,Activo
+CUS000118,Daniela,Herrera,Daniela Herrera,Female,1980-08-17,45,daniela.herrera118@gmail.com,+54 9 351 3126655,Córdoba,Córdoba,Retail,Bronze,2022-02-02,Activo
+CUS000119,Sebastián,Flores,Sebastián Flores,Male,1984-01-23,42,sebastian.flores119@yahoo.com.ar,+54 9 358 9453010,Río Cuarto,Córdoba,Retail,Silver,2024-11-17,Activo
+CUS000120,Manuel,Díaz,Manuel Díaz,Male,1992-09-03,33,manuel.diaz120@gmail.com,+54 9 3525 9035982,Jesús María,Córdoba,Business,Bronze,2025-08-10,Activo
+CUS000121,Antonella,Fernández,Antonella Fernández,Female,1958-10-30,67,antonella.fernandez121@gmail.com,+54 9 358 3117143,Río Cuarto,Córdoba,Retail,Silver,2023-10-22,Activo
+CUS000122,Diego,Torres,Diego Torres,Male,2005-03-05,21,diego.torres122@yahoo.com.ar,+54 9 351 2663938,Córdoba,Córdoba,Retail,Bronze,2024-12-22,Activo
+CUS000123,Alejandro,Silva,Alejandro Silva,Male,1970-11-14,55,alejandro.silva123@hotmail.com,+54 9 353 7942639,Villa María,Córdoba,Retail,Bronze,2024-05-30,Activo
+CUS000124,Valentina,Álvarez,Valentina Álvarez,Female,1989-11-13,36,valentina.alvarez124@outlook.com,+54 9 358 3560856,Río Cuarto,Córdoba,Retail,Bronze,2023-10-03,Activo
+CUS000125,Sofía,Fernández,Sofía Fernández,Female,1990-04-29,36,sofia.fernandez125@outlook.com,+54 9 3564 3182975,San Francisco,Córdoba,Retail,Silver,2022-07-17,Activo
+CUS000126,Diego,Molina,Diego Molina,Male,1962-07-19,63,diego.molina126@yahoo.com.ar,+54 9 351 1863121,Córdoba,Córdoba,Wholesale,Silver,2024-04-21,Activo
+CUS000127,Natalia,Benítez,Natalia Benítez,Female,1970-09-01,55,natalia.benitez127@hotmail.com,+54 9 358 2815603,Río Cuarto,Córdoba,Retail,Silver,2022-11-13,Activo
+CUS000128,Carolina,Herrera,Carolina Herrera,Female,1971-11-14,54,carolina.herrera128@gmail.com,+54 9 351 5487028,Córdoba,Córdoba,Retail,Bronze,2026-07-12,Activo
+CUS000129,Diego,Ruiz,Diego Ruiz,Male,1952-02-17,74,diego.ruiz129@yahoo.com.ar,+54 9 3547 2167449,Alta Gracia,Córdoba,Retail,Silver,2023-01-07,Activo
+CUS000130,Agustina,Gómez,Agustina Gómez,Female,1985-05-01,41,agustina.gomez130@hotmail.com,+54 9 353 7208460,Villa María,Córdoba,Retail,Bronze,2024-05-09,Activo
+CUS000131,Leandro,Fernández,Leandro Fernández,Male,1956-04-19,70,leandro.fernandez131@gmail.com,+54 9 351 2368710,Córdoba,Córdoba,Retail,Silver,2022-11-15,Activo
+CUS000132,Antonella,Ramírez,Antonella Ramírez,Female,1976-02-02,50,antonella.ramirez132@gmail.com,+54 9 3564 6791039,San Francisco,Córdoba,Retail,Bronze,2023-03-18,Activo
+CUS000133,Sebastián,Benítez,Sebastián Benítez,Male,1979-04-02,47,sebastian.benitez133@gmail.com,+54 9 351 1128967,Córdoba,Córdoba,Retail,Gold,2022-04-04,Activo
+CUS000134,Franco,Díaz,Franco Díaz,Male,1981-01-06,45,franco.diaz134@yahoo.com.ar,+54 9 351 3947669,Córdoba,Córdoba,Retail,Bronze,2022-09-03,Activo
+CUS000135,Romina,Molina,Romina Molina,Female,1983-05-10,43,romina.molina135@gmail.com,+54 9 351 8318550,Córdoba,Córdoba,Retail,Gold,2022-05-28,Activo
+CUS000136,Matías,Ramírez,Matías Ramírez,Male,2003-01-09,23,matias.ramirez136@yahoo.com.ar,+54 9 3564 5857259,San Francisco,Córdoba,Retail,Bronze,2024-04-08,Activo
+CUS000137,Laura,Flores,Laura Flores,Female,1984-01-17,42,laura.flores137@gmail.com,+54 9 351 5082173,Córdoba,Córdoba,Retail,Bronze,2022-06-30,Activo
+CUS000138,Gabriela,Silva,Gabriela Silva,Female,1982-01-15,44,gabriela.silva138@hotmail.com,+54 9 351 2281433,Córdoba,Córdoba,Retail,Bronze,2023-03-30,Activo
+CUS000139,Florencia,Ruiz,Florencia Ruiz,Female,1964-10-30,61,florencia.ruiz139@outlook.com,+54 9 351 4309671,Córdoba,Córdoba,Retail,Bronze,2023-04-29,Activo
+CUS000140,Lucas,Pérez,Lucas Pérez,Male,2007-12-01,18,lucas.perez140@yahoo.com.ar,+54 9 353 6422534,Villa María,Córdoba,Business,Silver,2024-10-08,Activo
+CUS000141,Sofía,Acosta,Sofía Acosta,Female,1991-04-03,35,sofia.acosta141@outlook.com,+54 9 351 1942411,Córdoba,Córdoba,Retail,Bronze,2025-07-17,Activo
+CUS000142,Ana,Rodríguez,Ana Rodríguez,Female,1984-08-29,41,ana.rodriguez142@gmail.com,+54 9 351 9507186,Córdoba,Córdoba,Retail,Silver,2023-08-11,Activo
+CUS000143,Martín,Flores,Martín Flores,Male,2002-11-13,23,martin.flores143@yahoo.com.ar,+54 9 351 9411547,Córdoba,Córdoba,Retail,Bronze,2025-08-27,Activo
+CUS000144,Paula,Ortiz,Paula Ortiz,Female,1959-02-23,67,paula.ortiz144@gmail.com,+54 9 358 5156449,Río Cuarto,Córdoba,Retail,Platinum,2024-10-30,Activo
+CUS000145,Leandro,Pérez,Leandro Pérez,Male,1984-03-24,42,leandro.perez145@yahoo.com.ar,+54 9 3547 7858012,Alta Gracia,Córdoba,Retail,Silver,2024-02-03,Activo
+CUS000146,Paula,Fernández,Paula Fernández,Female,1981-02-27,45,paula.fernandez146@yahoo.com.ar,+54 9 353 5767195,Villa María,Córdoba,Retail,Gold,2022-07-13,Activo
+CUS000147,Leandro,Martínez,Leandro Martínez,Male,1981-06-27,45,leandro.martinez147@hotmail.com,+54 9 358 6869018,Río Cuarto,Córdoba,Retail,Silver,2022-06-16,Activo
+CUS000148,Santiago,Castro,Santiago Castro,Male,1959-03-08,67,santiago.castro148@outlook.com,+54 9 353 3144023,Villa María,Córdoba,Retail,Gold,2023-09-27,Activo
+CUS000149,Manuel,Fernández,Manuel Fernández,Male,1989-07-26,36,manuel.fernandez149@outlook.com,+54 9 351 6181912,Córdoba,Córdoba,Retail,Bronze,2024-11-07,Activo
+CUS000150,Sebastián,Gómez,Sebastián Gómez,Male,1971-11-27,54,sebastian.gomez150@outlook.com,+54 9 351 2696860,Córdoba,Córdoba,Retail,Bronze,2022-10-09,Activo
+CUS000151,Manuel,Rodríguez,Manuel Rodríguez,Male,1981-10-17,44,manuel.rodriguez151@yahoo.com.ar,+54 9 358 3587931,Río Cuarto,Córdoba,Retail,Gold,2026-04-19,Activo
+CUS000152,Mateo,Silva,Mateo Silva,Male,1990-11-05,35,mateo.silva152@hotmail.com,+54 9 351 8452417,Córdoba,Córdoba,Retail,Silver,2022-03-31,Activo
+CUS000153,Tomás,Medina,Tomás Medina,Male,1973-01-14,53,tomas.medina153@yahoo.com.ar,+54 9 3525 4255051,Jesús María,Córdoba,Retail,Gold,2023-09-26,Activo
+CUS000154,Gonzalo,Vega,Gonzalo Vega,Male,1976-11-10,49,gonzalo.vega154@yahoo.com.ar,+54 9 351 3718884,Córdoba,Córdoba,Retail,Silver,2026-05-13,Activo
+CUS000155,Carolina,Rodríguez,Carolina Rodríguez,Female,1994-09-11,31,carolina.rodriguez155@gmail.com,+54 9 353 9655523,Villa María,Córdoba,Business,Bronze,2024-01-31,Activo
+CUS000156,Franco,Flores,Franco Flores,Male,1997-08-20,28,franco.flores156@gmail.com,+54 9 3541 4725179,Villa Carlos Paz,Córdoba,Retail,Gold,2022-10-29,Activo
+CUS000157,Andrés,Rodríguez,Andrés Rodríguez,Male,1987-02-24,39,andres.rodriguez157@yahoo.com.ar,+54 9 351 2369112,Córdoba,Córdoba,Retail,Bronze,2024-10-25,Activo
+CUS000158,Diego,Martínez,Diego Martínez,Male,1963-12-04,62,diego.martinez158@yahoo.com.ar,+54 9 351 3328554,Córdoba,Córdoba,Retail,Bronze,2022-03-20,Activo
+CUS000159,Lucas,González,Lucas González,Male,1974-07-17,51,lucas.gonzalez159@yahoo.com.ar,+54 9 3541 2865405,Villa Carlos Paz,Córdoba,Retail,Bronze,2023-03-18,Activo
+CUS000160,Daniela,Ramírez,Daniela Ramírez,Female,2007-06-16,19,daniela.ramirez160@yahoo.com.ar,+54 9 351 9993490,Córdoba,Córdoba,Retail,Bronze,2024-07-25,Activo
+CUS000161,Camila,Díaz,Camila Díaz,Female,1990-02-02,36,camila.diaz161@hotmail.com,+54 9 358 7988844,Río Cuarto,Córdoba,Retail,Silver,2022-01-04,Activo
+CUS000162,Pablo,Fernández,Pablo Fernández,Male,1998-10-10,27,pablo.fernandez162@gmail.com,+54 9 353 7550726,Villa María,Córdoba,Business,Bronze,2025-01-19,Activo
+CUS000163,Florencia,Romero,Florencia Romero,Female,1953-01-14,73,florencia.romero163@outlook.com,+54 9 3541 5045421,Villa Carlos Paz,Córdoba,Retail,Silver,2024-01-02,Activo
+CUS000164,Diego,Martínez,Diego Martínez,Male,1955-07-23,70,diego.martinez164@hotmail.com,+54 9 353 8795078,Villa María,Córdoba,Wholesale,Bronze,2023-12-23,Activo
+CUS000165,Camila,Fernández,Camila Fernández,Female,1992-08-22,33,camila.fernandez165@gmail.com,+54 9 351 4346548,Córdoba,Córdoba,Business,Bronze,2022-03-17,Activo
+CUS000166,Julieta,Medina,Julieta Medina,Female,1994-01-19,32,julieta.medina166@hotmail.com,+54 9 351 5800144,Córdoba,Córdoba,Retail,Silver,2023-06-03,Activo
+CUS000167,Diego,Romero,Diego Romero,Male,1962-09-30,63,diego.romero167@yahoo.com.ar,+54 9 351 8377556,Córdoba,Córdoba,Business,Bronze,2026-06-26,Activo
+CUS000168,Sebastián,Ortiz,Sebastián Ortiz,Male,1996-03-19,30,sebastian.ortiz168@outlook.com,+54 9 3547 2385991,Alta Gracia,Córdoba,Retail,Bronze,2024-01-23,Activo
+CUS000169,Mateo,Medina,Mateo Medina,Male,1977-12-08,48,mateo.medina169@outlook.com,+54 9 351 5960015,Córdoba,Córdoba,Retail,Silver,2023-10-20,Activo
+CUS000170,Antonella,Ruiz,Antonella Ruiz,Female,1991-09-11,34,antonella.ruiz170@outlook.com,+54 9 3564 8297090,San Francisco,Córdoba,Retail,Platinum,2022-03-28,Activo
+CUS000171,Lucas,Molina,Lucas Molina,Male,1988-01-09,38,lucas.molina171@hotmail.com,+54 9 353 1522452,Villa María,Córdoba,Retail,Silver,2024-01-15,Activo
+CUS000172,Martín,Martínez,Martín Martínez,Male,1957-08-12,68,martin.martinez172@outlook.com,+54 9 3541 7075878,Villa Carlos Paz,Córdoba,Retail,Silver,2023-04-29,Activo
+CUS000173,Gonzalo,Ruiz,Gonzalo Ruiz,Male,1984-12-15,41,gonzalo.ruiz173@hotmail.com,+54 9 3564 9882862,San Francisco,Córdoba,Retail,Bronze,2024-06-28,Activo
+CUS000174,Valentina,González,Valentina González,Female,1968-04-09,58,valentina.gonzalez174@gmail.com,+54 9 353 5391883,Villa María,Córdoba,Retail,Silver,2024-10-19,Activo
+CUS000175,Laura,Díaz,Laura Díaz,Female,1995-08-25,30,laura.diaz175@gmail.com,+54 9 351 8584017,Córdoba,Córdoba,Retail,Silver,2023-02-14,Activo
+CUS000176,Diego,Molina,Diego Molina,Male,1982-10-01,43,diego.molina176@outlook.com,+54 9 351 6032437,Córdoba,Córdoba,Business,Silver,2025-12-24,Activo
+CUS000177,Mateo,Ruiz,Mateo Ruiz,Male,1997-03-22,29,mateo.ruiz177@hotmail.com,+54 9 351 3329967,Córdoba,Córdoba,Retail,Bronze,2023-04-05,Activo
+CUS000178,Natalia,Ruiz,Natalia Ruiz,Female,1993-07-06,33,natalia.ruiz178@hotmail.com,+54 9 3543 2446455,Villa Allende,Córdoba,Retail,Bronze,2026-07-04,Activo
+CUS000179,Sebastián,Benítez,Sebastián Benítez,Male,1988-06-07,38,sebastian.benitez179@gmail.com,+54 9 351 3102634,Córdoba,Córdoba,Wholesale,Silver,2026-04-25,Activo
+CUS000180,Agustina,Ruiz,Agustina Ruiz,Female,1963-02-04,63,agustina.ruiz180@hotmail.com,+54 9 353 3164813,Villa María,Córdoba,Retail,Gold,2026-05-17,Activo
+CUS000181,Valentina,Benítez,Valentina Benítez,Female,1965-04-23,61,valentina.benitez181@outlook.com,+54 9 351 4782763,Córdoba,Córdoba,Retail,Gold,2023-09-15,Activo
+CUS000182,Lucas,Romero,Lucas Romero,Male,1969-03-11,57,lucas.romero182@outlook.com,+54 9 3525 3100009,Jesús María,Córdoba,Retail,Silver,2025-07-24,Activo
+CUS000183,Lucía,Herrera,Lucía Herrera,Female,2003-09-03,22,lucia.herrera183@outlook.com,+54 9 351 1691125,Córdoba,Córdoba,Business,Bronze,2022-11-12,Activo
+CUS000184,Natalia,Romero,Natalia Romero,Female,1970-06-29,56,natalia.romero184@gmail.com,+54 9 358 9355692,Río Cuarto,Córdoba,Business,Bronze,2026-04-20,Activo
+CUS000185,Facundo,Acosta,Facundo Acosta,Male,1973-07-20,52,facundo.acosta185@yahoo.com.ar,+54 9 3541 5990112,Villa Carlos Paz,Córdoba,Retail,Silver,2026-07-07,Activo
+CUS000186,Victoria,Acosta,Victoria Acosta,Female,1993-03-31,33,victoria.acosta186@hotmail.com,+54 9 351 6244264,Córdoba,Córdoba,Business,Bronze,2023-02-22,Activo
+CUS000187,Pablo,Torres,Pablo Torres,Male,1963-04-24,63,pablo.torres187@gmail.com,+54 9 351 6353876,Córdoba,Córdoba,Retail,Bronze,2026-04-07,Activo
+CUS000188,Camila,López,Camila López,Female,1956-02-14,70,camila.lopez188@yahoo.com.ar,+54 9 3525 5165284,Jesús María,Córdoba,Wholesale,Gold,2023-08-18,Activo
+CUS000189,Matías,Silva,Matías Silva,Male,1979-08-21,46,matias.silva189@yahoo.com.ar,+54 9 3564 9635649,San Francisco,Córdoba,Retail,Gold,2023-01-24,Activo
+CUS000190,Sofía,Torres,Sofía Torres,Female,1996-12-04,29,sofia.torres190@hotmail.com,+54 9 3525 6920597,Jesús María,Córdoba,Retail,Bronze,2024-07-25,Activo
+CUS000191,Sebastián,Díaz,Sebastián Díaz,Male,1999-09-24,26,sebastian.diaz191@yahoo.com.ar,+54 9 3541 3247055,Villa Carlos Paz,Córdoba,Business,Silver,2022-01-17,Activo
+CUS000192,Pablo,Rodríguez,Pablo Rodríguez,Male,1987-07-09,39,pablo.rodriguez192@hotmail.com,+54 9 358 7082139,Río Cuarto,Córdoba,Retail,Bronze,2022-04-15,Activo
+CUS000193,Romina,Romero,Romina Romero,Female,2007-06-30,19,romina.romero193@hotmail.com,+54 9 358 2622046,Río Cuarto,Córdoba,Retail,Silver,2025-10-25,Activo
+CUS000194,Florencia,Vega,Florencia Vega,Female,1964-07-10,62,florencia.vega194@yahoo.com.ar,+54 9 358 9389915,Río Cuarto,Córdoba,Retail,Bronze,2023-02-12,Activo
+CUS000195,Sebastián,Benítez,Sebastián Benítez,Male,1992-07-30,33,sebastian.benitez195@hotmail.com,+54 9 358 6502353,Río Cuarto,Córdoba,Business,Bronze,2022-11-02,Activo
+CUS000196,Laura,Silva,Laura Silva,Female,1978-06-05,48,laura.silva196@yahoo.com.ar,+54 9 351 6029651,Córdoba,Córdoba,Retail,Bronze,2025-04-30,Activo
+CUS000197,Valentina,Ramírez,Valentina Ramírez,Female,2003-12-12,22,valentina.ramirez197@gmail.com,+54 9 3541 8962302,Villa Carlos Paz,Córdoba,Retail,Silver,2023-09-23,Activo
+CUS000198,Matías,Herrera,Matías Herrera,Male,1971-12-30,54,matias.herrera198@yahoo.com.ar,+54 9 351 3860717,Córdoba,Córdoba,Retail,Silver,2026-01-17,Activo
+CUS000199,Federico,Martínez,Federico Martínez,Male,1973-04-23,53,federico.martinez199@gmail.com,+54 9 358 4200829,Río Cuarto,Córdoba,Retail,Bronze,2022-03-06,Activo
+CUS000200,Martina,Ramírez,Martina Ramírez,Female,1996-08-07,29,martina.ramirez200@yahoo.com.ar,+54 9 358 2044906,Río Cuarto,Córdoba,Retail,Bronze,2026-05-07,Activo
+CUS000201,Sebastián,Benítez,Sebastián Benítez,Male,1985-05-21,41,sebastian.benitez201@yahoo.com.ar,+54 9 3525 9944387,Jesús María,Córdoba,Retail,Bronze,2023-10-05,Activo
+CUS000202,Franco,Castro,Franco Castro,Male,1995-01-07,31,franco.castro202@outlook.com,+54 9 3525 6007984,Jesús María,Córdoba,Retail,Platinum,2023-01-29,Activo
+CUS000203,Gabriela,Ortiz,Gabriela Ortiz,Female,1970-03-06,56,gabriela.ortiz203@outlook.com,+54 9 3564 9049765,San Francisco,Córdoba,Retail,Gold,2025-11-14,Activo
+CUS000204,Franco,Díaz,Franco Díaz,Male,1962-07-07,64,franco.diaz204@yahoo.com.ar,+54 9 358 7619156,Río Cuarto,Córdoba,Retail,Gold,2025-03-20,Activo
+CUS000205,Facundo,Rodríguez,Facundo Rodríguez,Male,1977-05-21,49,facundo.rodriguez205@yahoo.com.ar,+54 9 351 5302415,Córdoba,Córdoba,Retail,Bronze,2026-01-02,Activo
+CUS000206,Franco,Medina,Franco Medina,Male,1975-12-13,50,franco.medina206@hotmail.com,+54 9 351 5067770,Córdoba,Córdoba,Retail,Gold,2022-10-09,Activo
+CUS000207,Daniela,Rodríguez,Daniela Rodríguez,Female,1960-07-27,65,daniela.rodriguez207@yahoo.com.ar,+54 9 351 2686863,Córdoba,Córdoba,Retail,Bronze,2024-04-26,Activo
+CUS000208,Mateo,Ramírez,Mateo Ramírez,Male,1994-04-04,32,mateo.ramirez208@outlook.com,+54 9 358 6388299,Río Cuarto,Córdoba,Retail,Bronze,2024-09-04,Activo
+CUS000209,Matías,Sánchez,Matías Sánchez,Male,1999-08-04,26,matias.sanchez209@gmail.com,+54 9 3564 3937099,San Francisco,Córdoba,Retail,Gold,2026-02-21,Activo
+CUS000210,Martín,Torres,Martín Torres,Male,1996-01-09,30,martin.torres210@outlook.com,+54 9 3525 1628578,Jesús María,Córdoba,Retail,Silver,2023-01-17,Activo
+CUS000211,Paula,Díaz,Paula Díaz,Female,1992-05-05,34,paula.diaz211@yahoo.com.ar,+54 9 353 3251501,Villa María,Córdoba,Business,Bronze,2025-08-06,Activo
+CUS000212,Valentina,Álvarez,Valentina Álvarez,Female,1966-02-27,60,valentina.alvarez212@outlook.com,+54 9 353 4123902,Villa María,Córdoba,Retail,Bronze,2026-02-06,Activo
+CUS000213,Martina,Pérez,Martina Pérez,Female,2006-05-23,20,martina.perez213@yahoo.com.ar,+54 9 3547 9644974,Alta Gracia,Córdoba,Retail,Bronze,2025-08-01,Activo
+CUS000214,Camila,Acosta,Camila Acosta,Female,1980-08-11,45,camila.acosta214@yahoo.com.ar,+54 9 351 4951390,Córdoba,Córdoba,Retail,Bronze,2023-05-24,Activo
+CUS000215,Natalia,Silva,Natalia Silva,Female,2002-12-23,23,natalia.silva215@outlook.com,+54 9 351 4964499,Córdoba,Córdoba,Retail,Bronze,2022-01-24,Activo
+CUS000216,Julieta,Molina,Julieta Molina,Female,1996-08-30,29,julieta.molina216@gmail.com,+54 9 3564 5949909,San Francisco,Córdoba,Retail,Bronze,2025-12-11,Activo
+CUS000217,Sebastián,Martínez,Sebastián Martínez,Male,1992-05-25,34,sebastian.martinez217@outlook.com,+54 9 3543 7976731,Villa Allende,Córdoba,Retail,Gold,2026-03-12,Activo
+CUS000218,Joaquín,Vega,Joaquín Vega,Male,1973-10-12,52,joaquin.vega218@gmail.com,+54 9 3564 9816538,San Francisco,Córdoba,Retail,Silver,2025-10-25,Activo
+CUS000219,Natalia,López,Natalia López,Female,1957-02-13,69,natalia.lopez219@hotmail.com,+54 9 3547 3514105,Alta Gracia,Córdoba,Retail,Gold,2025-01-26,Activo
+CUS000220,Martina,Ortiz,Martina Ortiz,Female,2003-11-24,22,martina.ortiz220@yahoo.com.ar,+54 9 351 1933413,Córdoba,Córdoba,Retail,Bronze,2024-09-28,Activo
+CUS000221,Ana,Medina,Ana Medina,Female,1993-01-23,33,ana.medina221@gmail.com,+54 9 3541 7642917,Villa Carlos Paz,Córdoba,Retail,Bronze,2025-10-09,Activo
+CUS000222,Sofía,Rodríguez,Sofía Rodríguez,Female,1989-08-04,36,sofia.rodriguez222@gmail.com,+54 9 3564 2157949,San Francisco,Córdoba,Wholesale,Bronze,2023-12-07,Activo
+CUS000223,Lucía,Vega,Lucía Vega,Female,1963-09-24,62,lucia.vega223@yahoo.com.ar,+54 9 358 7282411,Río Cuarto,Córdoba,Wholesale,Bronze,2026-04-18,Activo
+CUS000224,Federico,Torres,Federico Torres,Male,1958-10-12,67,federico.torres224@hotmail.com,+54 9 3525 6834610,Jesús María,Córdoba,Retail,Platinum,2025-10-30,Activo
+CUS000225,Camila,Silva,Camila Silva,Female,1971-07-24,54,camila.silva225@outlook.com,+54 9 3564 8767916,San Francisco,Córdoba,Retail,Bronze,2022-01-08,Activo
+CUS000226,Tomás,Sánchez,Tomás Sánchez,Male,1992-11-26,33,tomas.sanchez226@hotmail.com,+54 9 351 2893218,Córdoba,Córdoba,Retail,Silver,2023-12-10,Activo
+CUS000227,Juan,Sánchez,Juan Sánchez,Male,1970-01-25,56,juan.sanchez227@gmail.com,+54 9 351 8490038,Córdoba,Córdoba,Retail,Silver,2022-05-18,Activo
+CUS000228,Ana,Torres,Ana Torres,Female,1990-12-17,35,ana.torres228@gmail.com,+54 9 353 3351084,Villa María,Córdoba,Retail,Bronze,2023-04-25,Activo
+CUS000229,Matías,Álvarez,Matías Álvarez,Male,2003-05-22,23,matias.alvarez229@outlook.com,+54 9 3541 4974590,Villa Carlos Paz,Córdoba,Retail,Bronze,2025-05-09,Activo
+CUS000230,Tomás,Ramírez,Tomás Ramírez,Male,1978-07-16,47,tomas.ramirez230@hotmail.com,+54 9 351 8167236,Córdoba,Córdoba,Retail,Bronze,2023-07-18,Activo
+CUS000231,Julieta,Benítez,Julieta Benítez,Female,1980-03-05,46,julieta.benitez231@hotmail.com,+54 9 351 6031294,Córdoba,Córdoba,Retail,Silver,2025-11-27,Activo
+CUS000232,Daniela,Díaz,Daniela Díaz,Female,1964-07-13,62,daniela.diaz232@gmail.com,+54 9 353 7923579,Villa María,Córdoba,Wholesale,Silver,2026-07-09,Activo
+CUS000233,Daniela,Romero,Daniela Romero,Female,1969-10-27,56,daniela.romero233@yahoo.com.ar,+54 9 358 7225647,Río Cuarto,Córdoba,Retail,Silver,2023-11-08,Activo
+CUS000234,Carolina,Torres,Carolina Torres,Female,2005-11-08,20,carolina.torres234@gmail.com,+54 9 351 4156856,Córdoba,Córdoba,Retail,Silver,2025-05-19,Activo
+CUS000235,Joaquín,Acosta,Joaquín Acosta,Male,1970-04-27,56,joaquin.acosta235@gmail.com,+54 9 351 4553544,Córdoba,Córdoba,Business,Platinum,2023-11-13,Activo
+CUS000236,Micaela,Sánchez,Micaela Sánchez,Female,2005-10-21,20,micaela.sanchez236@hotmail.com,+54 9 351 6395804,Córdoba,Córdoba,Retail,Bronze,2025-12-12,Activo
+CUS000237,Pablo,Díaz,Pablo Díaz,Male,1975-01-17,51,pablo.diaz237@yahoo.com.ar,+54 9 353 8818250,Villa María,Córdoba,Retail,Platinum,2024-01-07,Activo
+CUS000238,Paula,Gómez,Paula Gómez,Female,1984-11-02,41,paula.gomez238@hotmail.com,+54 9 351 3448176,Córdoba,Córdoba,Retail,Silver,2023-10-03,Activo
+CUS000239,Andrés,Díaz,Andrés Díaz,Male,1965-04-03,61,andres.diaz239@yahoo.com.ar,+54 9 351 5122665,Córdoba,Córdoba,Retail,Silver,2023-02-06,Activo
+CUS000240,Franco,Vega,Franco Vega,Male,1995-06-02,31,franco.vega240@yahoo.com.ar,+54 9 358 8731427,Río Cuarto,Córdoba,Retail,Silver,2026-01-21,Activo
+CUS000241,Romina,Acosta,Romina Acosta,Female,1968-02-03,58,romina.acosta241@gmail.com,+54 9 3543 9790328,Villa Allende,Córdoba,Retail,Gold,2025-01-15,Activo
+CUS000242,Martín,Vega,Martín Vega,Male,1952-02-26,74,martin.vega242@hotmail.com,+54 9 351 2140312,Córdoba,Córdoba,Retail,Bronze,2024-04-24,Activo
+CUS000243,Florencia,Rodríguez,Florencia Rodríguez,Female,2007-01-04,19,florencia.rodriguez243@yahoo.com.ar,+54 9 358 9184838,Río Cuarto,Córdoba,Retail,Bronze,2025-07-30,Activo
+CUS000244,María,Benítez,María Benítez,Female,1976-03-24,50,maria.benitez244@gmail.com,+54 9 3543 9425786,Villa Allende,Córdoba,Retail,Silver,2025-01-02,Activo
+CUS000245,Mateo,López,Mateo López,Male,1960-03-22,66,mateo.lopez245@hotmail.com,+54 9 351 9832465,Córdoba,Córdoba,Retail,Bronze,2024-12-09,Activo
+CUS000246,Lucas,Ruiz,Lucas Ruiz,Male,1988-01-03,38,lucas.ruiz246@hotmail.com,+54 9 353 6032739,Villa María,Córdoba,Retail,Gold,2024-07-29,Activo
+CUS000247,Martín,Fernández,Martín Fernández,Male,1987-12-10,38,martin.fernandez247@yahoo.com.ar,+54 9 351 1941452,Córdoba,Córdoba,Retail,Silver,2024-02-16,Activo
+CUS000248,Victoria,Suárez,Victoria Suárez,Female,1981-04-20,45,victoria.suarez248@gmail.com,+54 9 3543 9861040,Villa Allende,Córdoba,Business,Bronze,2025-03-04,Activo
+CUS000249,Matías,Acosta,Matías Acosta,Male,1975-11-26,50,matias.acosta249@outlook.com,+54 9 3547 1552000,Alta Gracia,Córdoba,Retail,Gold,2022-04-06,Activo
+CUS000250,Martina,Herrera,Martina Herrera,Female,1964-07-07,62,martina.herrera250@yahoo.com.ar,+54 9 3541 2290796,Villa Carlos Paz,Córdoba,Retail,Silver,2026-03-21,Activo
+CUS000251,Federico,Molina,Federico Molina,Male,2000-01-29,26,federico.molina251@hotmail.com,+54 9 351 2315798,Córdoba,Córdoba,Retail,Platinum,2023-11-11,Activo
+CUS000252,Victoria,Sánchez,Victoria Sánchez,Female,1958-05-26,68,victoria.sanchez252@yahoo.com.ar,+54 9 358 6475691,Río Cuarto,Córdoba,Retail,Bronze,2023-11-29,Activo
+CUS000253,Sebastián,Sánchez,Sebastián Sánchez,Male,1983-07-03,43,sebastian.sanchez253@yahoo.com.ar,+54 9 3525 4116163,Jesús María,Córdoba,Retail,Silver,2025-02-06,Activo
+CUS000254,Laura,Díaz,Laura Díaz,Female,1973-09-09,52,laura.diaz254@outlook.com,+54 9 351 3587398,Córdoba,Córdoba,Retail,Silver,2025-12-31,Activo
+CUS000255,Julieta,Álvarez,Julieta Álvarez,Female,1983-12-10,42,julieta.alvarez255@outlook.com,+54 9 351 8461429,Córdoba,Córdoba,Retail,Bronze,2022-08-07,Activo
+CUS000256,Lucía,Ramírez,Lucía Ramírez,Female,1991-11-06,34,lucia.ramirez256@yahoo.com.ar,+54 9 353 2732967,Villa María,Córdoba,Retail,Bronze,2025-02-14,Activo
+CUS000257,Laura,Álvarez,Laura Álvarez,Female,1986-02-21,40,laura.alvarez257@yahoo.com.ar,+54 9 351 2421022,Córdoba,Córdoba,Retail,Silver,2022-01-26,Activo
+CUS000258,Tomás,Herrera,Tomás Herrera,Male,1998-05-01,28,tomas.herrera258@hotmail.com,+54 9 358 3329349,Río Cuarto,Córdoba,Retail,Bronze,2022-12-14,Activo
+CUS000259,Lucía,Ramírez,Lucía Ramírez,Female,1976-05-03,50,lucia.ramirez259@gmail.com,+54 9 351 7058670,Córdoba,Córdoba,Retail,Bronze,2024-05-12,Activo
+CUS000260,Leandro,Castro,Leandro Castro,Male,1969-02-14,57,leandro.castro260@outlook.com,+54 9 351 1113537,Córdoba,Córdoba,Wholesale,Bronze,2024-07-26,Activo
+CUS000261,Diego,Flores,Diego Flores,Male,1981-08-11,44,diego.flores261@hotmail.com,+54 9 3541 6040467,Villa Carlos Paz,Córdoba,Retail,Gold,2024-05-31,Activo
+CUS000262,Paula,Pérez,Paula Pérez,Female,1987-04-23,39,paula.perez262@yahoo.com.ar,+54 9 351 5067204,Córdoba,Córdoba,Retail,Bronze,2023-10-16,Activo
+CUS000263,Pablo,López,Pablo López,Male,2002-03-02,24,pablo.lopez263@hotmail.com,+54 9 358 1451577,Río Cuarto,Córdoba,Wholesale,Bronze,2023-02-14,Activo
+CUS000264,Gonzalo,Díaz,Gonzalo Díaz,Male,1957-10-14,68,gonzalo.diaz264@yahoo.com.ar,+54 9 3541 3335038,Villa Carlos Paz,Córdoba,Retail,Bronze,2026-06-18,Activo
+CUS000265,Andrés,Torres,Andrés Torres,Male,1958-03-20,68,andres.torres265@yahoo.com.ar,+54 9 3543 7724393,Villa Allende,Córdoba,Retail,Gold,2024-07-08,Activo
+CUS000266,Andrés,Medina,Andrés Medina,Male,1954-11-17,71,andres.medina266@gmail.com,+54 9 3525 2834914,Jesús María,Córdoba,Retail,Silver,2026-06-08,Activo
+CUS000267,Laura,Rodríguez,Laura Rodríguez,Female,2002-02-09,24,laura.rodriguez267@yahoo.com.ar,+54 9 358 6563269,Río Cuarto,Córdoba,Wholesale,Bronze,2025-08-14,Activo
+CUS000268,Carolina,Sánchez,Carolina Sánchez,Female,1997-05-24,29,carolina.sanchez268@hotmail.com,+54 9 353 8478923,Villa María,Córdoba,Retail,Bronze,2026-03-10,Activo
+CUS000269,Manuel,Martínez,Manuel Martínez,Male,1982-07-12,44,manuel.martinez269@outlook.com,+54 9 353 7978909,Villa María,Córdoba,Business,Bronze,2022-02-20,Activo
+CUS000270,Santiago,Ruiz,Santiago Ruiz,Male,1979-07-25,46,santiago.ruiz270@hotmail.com,+54 9 353 9742856,Villa María,Córdoba,Retail,Bronze,2023-12-04,Activo
+CUS000271,Antonella,Álvarez,Antonella Álvarez,Female,1957-08-10,68,antonella.alvarez271@gmail.com,+54 9 351 1378915,Córdoba,Córdoba,Business,Silver,2023-09-07,Activo
+CUS000272,Mateo,Silva,Mateo Silva,Male,1973-06-18,53,mateo.silva272@hotmail.com,+54 9 351 6553084,Córdoba,Córdoba,Retail,Gold,2024-11-22,Activo
+CUS000273,Julieta,Suárez,Julieta Suárez,Female,1968-02-17,58,julieta.suarez273@yahoo.com.ar,+54 9 358 7636771,Río Cuarto,Córdoba,Retail,Silver,2023-01-17,Activo
+CUS000274,Natalia,Ramírez,Natalia Ramírez,Female,1986-06-19,40,natalia.ramirez274@hotmail.com,+54 9 3564 5669851,San Francisco,Córdoba,Retail,Silver,2022-01-10,Activo
+CUS000275,Valentina,Medina,Valentina Medina,Female,1968-05-09,58,valentina.medina275@yahoo.com.ar,+54 9 351 2911847,Córdoba,Córdoba,Retail,Gold,2024-01-20,Activo
+CUS000276,Diego,Castro,Diego Castro,Male,1986-06-12,40,diego.castro276@gmail.com,+54 9 351 6837206,Córdoba,Córdoba,Retail,Bronze,2025-06-05,Activo
+CUS000277,Gabriela,Castro,Gabriela Castro,Female,2004-07-11,22,gabriela.castro277@outlook.com,+54 9 358 2977390,Río Cuarto,Córdoba,Retail,Bronze,2022-06-23,Activo
+CUS000278,Camila,Benítez,Camila Benítez,Female,1986-06-07,40,camila.benitez278@yahoo.com.ar,+54 9 358 8097413,Río Cuarto,Córdoba,Retail,Silver,2024-05-06,Activo
+CUS000279,Mateo,Medina,Mateo Medina,Male,1966-07-20,59,mateo.medina279@hotmail.com,+54 9 351 6277776,Córdoba,Córdoba,Business,Silver,2024-09-29,Activo
+CUS000280,Juan,Acosta,Juan Acosta,Male,1963-10-30,62,juan.acosta280@yahoo.com.ar,+54 9 3541 7864135,Villa Carlos Paz,Córdoba,Retail,Bronze,2023-02-04,Activo
+CUS000281,Sebastián,Pérez,Sebastián Pérez,Male,1958-12-30,67,sebastian.perez281@hotmail.com,+54 9 351 5900455,Córdoba,Córdoba,Retail,Bronze,2025-03-03,Activo
+CUS000282,Antonella,Herrera,Antonella Herrera,Female,1996-01-07,30,antonella.herrera282@gmail.com,+54 9 353 5494430,Villa María,Córdoba,Retail,Gold,2025-01-30,Activo
+CUS000283,Ana,Vega,Ana Vega,Female,1991-03-06,35,ana.vega283@yahoo.com.ar,+54 9 351 2718262,Córdoba,Córdoba,Retail,Silver,2025-01-23,Activo
+CUS000284,Ana,Flores,Ana Flores,Female,1975-02-27,51,ana.flores284@gmail.com,+54 9 3547 8366370,Alta Gracia,Córdoba,Business,Bronze,2023-12-15,Activo
+CUS000285,Joaquín,Silva,Joaquín Silva,Male,2004-04-29,22,joaquin.silva285@yahoo.com.ar,+54 9 351 3784709,Córdoba,Córdoba,Retail,Silver,2025-11-12,Activo
+CUS000286,Martín,Herrera,Martín Herrera,Male,1983-01-20,43,martin.herrera286@hotmail.com,+54 9 351 6430006,Córdoba,Córdoba,Wholesale,Bronze,2024-12-26,Activo
+CUS000287,Manuel,Molina,Manuel Molina,Male,1960-02-15,66,manuel.molina287@yahoo.com.ar,+54 9 3525 1994652,Jesús María,Córdoba,Wholesale,Gold,2022-10-05,Activo
+CUS000288,Camila,Sánchez,Camila Sánchez,Female,1964-09-13,61,camila.sanchez288@hotmail.com,+54 9 351 7588425,Córdoba,Córdoba,Retail,Silver,2025-12-27,Activo
+CUS000289,Victoria,Torres,Victoria Torres,Female,1992-02-17,34,victoria.torres289@gmail.com,+54 9 358 7758714,Río Cuarto,Córdoba,Retail,Bronze,2022-06-04,Activo
+CUS000290,Pablo,Flores,Pablo Flores,Male,1995-05-14,31,pablo.flores290@gmail.com,+54 9 358 8691502,Río Cuarto,Córdoba,Retail,Silver,2023-11-02,Activo
+CUS000291,Alejandro,Torres,Alejandro Torres,Male,1971-02-14,55,alejandro.torres291@yahoo.com.ar,+54 9 3541 5505300,Villa Carlos Paz,Córdoba,Retail,Bronze,2024-05-29,Activo
+CUS000292,Santiago,Herrera,Santiago Herrera,Male,1995-02-14,31,santiago.herrera292@gmail.com,+54 9 351 1770794,Córdoba,Córdoba,Retail,Silver,2026-06-03,Activo
+CUS000293,Valentina,Pérez,Valentina Pérez,Female,1991-03-04,35,valentina.perez293@yahoo.com.ar,+54 9 351 4394336,Córdoba,Córdoba,Wholesale,Gold,2024-07-23,Activo
+CUS000294,Facundo,Pérez,Facundo Pérez,Male,1976-03-01,50,facundo.perez294@outlook.com,+54 9 358 2382787,Río Cuarto,Córdoba,Retail,Gold,2022-07-11,Activo
+CUS000295,Julieta,Suárez,Julieta Suárez,Female,1978-12-27,47,julieta.suarez295@hotmail.com,+54 9 3564 8201300,San Francisco,Córdoba,Retail,Silver,2026-01-26,Activo
+CUS000296,Micaela,Fernández,Micaela Fernández,Female,1963-06-27,63,micaela.fernandez296@yahoo.com.ar,+54 9 351 1155809,Córdoba,Córdoba,Retail,Bronze,2025-04-30,Activo
+CUS000297,Victoria,Ortiz,Victoria Ortiz,Female,1963-06-10,63,victoria.ortiz297@yahoo.com.ar,+54 9 351 2498726,Córdoba,Córdoba,Retail,Bronze,2024-09-05,Activo
+CUS000298,Gabriela,Martínez,Gabriela Martínez,Female,1985-12-01,40,gabriela.martinez298@hotmail.com,+54 9 3541 3396676,Villa Carlos Paz,Córdoba,Retail,Silver,2026-05-04,Activo
+CUS000299,Mateo,Flores,Mateo Flores,Male,1983-02-01,43,mateo.flores299@hotmail.com,+54 9 351 7907345,Córdoba,Córdoba,Retail,Bronze,2026-01-19,Activo
+CUS000300,Valentina,Martínez,Valentina Martínez,Female,1962-08-18,63,valentina.martinez300@outlook.com,+54 9 3564 8203947,San Francisco,Córdoba,Retail,Bronze,2025-04-22,Activo
+CUS000301,Sofía,Sánchez,Sofía Sánchez,Female,2001-03-24,25,sofia.sanchez301@outlook.com,+54 9 358 1450038,Río Cuarto,Córdoba,Business,Silver,2025-05-15,Activo
+CUS000302,Agustina,Castro,Agustina Castro,Female,1997-04-17,29,agustina.castro302@outlook.com,+54 9 3564 1915518,San Francisco,Córdoba,Retail,Silver,2023-01-22,Activo
+CUS000303,Julieta,López,Julieta López,Female,1973-03-17,53,julieta.lopez303@gmail.com,+54 9 358 9863176,Río Cuarto,Córdoba,Business,Bronze,2024-10-20,Activo
+CUS000304,Paula,Martínez,Paula Martínez,Female,1986-04-14,40,paula.martinez304@hotmail.com,+54 9 351 8902314,Córdoba,Córdoba,Wholesale,Silver,2025-03-10,Activo
+CUS000305,Sofía,González,Sofía González,Female,1975-02-07,51,sofia.gonzalez305@gmail.com,+54 9 351 7676912,Córdoba,Córdoba,Retail,Silver,2023-03-18,Activo
+CUS000306,Victoria,Ramírez,Victoria Ramírez,Female,1987-09-02,38,victoria.ramirez306@hotmail.com,+54 9 358 5655136,Río Cuarto,Córdoba,Retail,Bronze,2022-06-18,Activo
+CUS000307,Santiago,Medina,Santiago Medina,Male,1980-11-22,45,santiago.medina307@gmail.com,+54 9 358 6203780,Río Cuarto,Córdoba,Retail,Silver,2024-03-11,Activo
+CUS000308,Martín,Sánchez,Martín Sánchez,Male,1959-04-26,67,martin.sanchez308@gmail.com,+54 9 351 6189026,Córdoba,Córdoba,Retail,Silver,2024-06-08,Activo
+CUS000309,María,Ortiz,María Ortiz,Female,1963-11-22,62,maria.ortiz309@yahoo.com.ar,+54 9 351 6816746,Córdoba,Córdoba,Retail,Silver,2025-12-07,Activo
+CUS000310,Mateo,Ruiz,Mateo Ruiz,Male,1962-12-20,63,mateo.ruiz310@outlook.com,+54 9 3541 2980663,Villa Carlos Paz,Córdoba,Retail,Bronze,2026-03-16,Activo
+CUS000311,Franco,Benítez,Franco Benítez,Male,1957-04-23,69,franco.benitez311@gmail.com,+54 9 3564 9323974,San Francisco,Córdoba,Retail,Bronze,2023-06-23,Activo
+CUS000312,Natalia,Pérez,Natalia Pérez,Female,1984-07-26,41,natalia.perez312@gmail.com,+54 9 351 2934976,Córdoba,Córdoba,Retail,Bronze,2022-11-19,Activo
+CUS000313,María,Sánchez,María Sánchez,Female,1955-09-15,70,maria.sanchez313@hotmail.com,+54 9 351 4002466,Córdoba,Córdoba,Business,Gold,2024-08-24,Activo
+CUS000314,Andrés,Sánchez,Andrés Sánchez,Male,1980-06-13,46,andres.sanchez314@outlook.com,+54 9 351 5550953,Córdoba,Córdoba,Business,Silver,2023-05-24,Activo
+CUS000315,Ana,Pérez,Ana Pérez,Female,1971-08-09,54,ana.perez315@gmail.com,+54 9 353 7726402,Villa María,Córdoba,Retail,Bronze,2026-07-06,Activo
+CUS000316,Gabriela,Álvarez,Gabriela Álvarez,Female,1959-05-01,67,gabriela.alvarez316@outlook.com,+54 9 353 4366703,Villa María,Córdoba,Retail,Silver,2025-02-06,Activo
+CUS000317,Tomás,Flores,Tomás Flores,Male,1984-08-14,41,tomas.flores317@hotmail.com,+54 9 3543 5112546,Villa Allende,Córdoba,Retail,Gold,2025-04-26,Activo
+CUS000318,Romina,Ruiz,Romina Ruiz,Female,1952-06-10,74,romina.ruiz318@yahoo.com.ar,+54 9 351 6159172,Córdoba,Córdoba,Retail,Bronze,2023-11-18,Activo
+CUS000319,Micaela,Rodríguez,Micaela Rodríguez,Female,1964-05-09,62,micaela.rodriguez319@gmail.com,+54 9 351 4883465,Córdoba,Córdoba,Business,Bronze,2025-12-28,Activo
+CUS000320,Pablo,Flores,Pablo Flores,Male,1959-03-14,67,pablo.flores320@hotmail.com,+54 9 351 7616116,Córdoba,Córdoba,Retail,Silver,2025-04-04,Activo
+CUS000321,Camila,Sánchez,Camila Sánchez,Female,1977-09-30,48,camila.sanchez321@yahoo.com.ar,+54 9 3541 6473593,Villa Carlos Paz,Córdoba,Retail,Bronze,2023-06-19,Activo
+CUS000322,Martina,Martínez,Martina Martínez,Female,2004-01-14,22,martina.martinez322@hotmail.com,+54 9 351 8542478,Córdoba,Córdoba,Retail,Bronze,2022-08-12,Activo
+CUS000323,Joaquín,Flores,Joaquín Flores,Male,1979-03-29,47,joaquin.flores323@gmail.com,+54 9 351 2517010,Córdoba,Córdoba,Retail,Silver,2024-08-06,Activo
+CUS000324,Leandro,Rodríguez,Leandro Rodríguez,Male,1970-11-14,55,leandro.rodriguez324@hotmail.com,+54 9 351 6968373,Córdoba,Córdoba,Retail,Bronze,2023-11-03,Activo
+CUS000325,Lucía,González,Lucía González,Female,1987-11-11,38,lucia.gonzalez325@hotmail.com,+54 9 353 2589226,Villa María,Córdoba,Retail,Silver,2024-07-15,Activo
+CUS000326,María,Rodríguez,María Rodríguez,Female,1971-07-10,55,maria.rodriguez326@yahoo.com.ar,+54 9 351 7245146,Córdoba,Córdoba,Retail,Gold,2022-09-25,Activo
+CUS000327,Natalia,Romero,Natalia Romero,Female,1958-04-23,68,natalia.romero327@hotmail.com,+54 9 3543 8439543,Villa Allende,Córdoba,Retail,Bronze,2022-02-14,Activo
+CUS000328,Diego,López,Diego López,Male,1955-05-31,71,diego.lopez328@yahoo.com.ar,+54 9 351 7626978,Córdoba,Córdoba,Retail,Bronze,2024-08-02,Activo
+CUS000329,Florencia,Gómez,Florencia Gómez,Female,1968-05-15,58,florencia.gomez329@hotmail.com,+54 9 351 1581321,Córdoba,Córdoba,Retail,Silver,2023-07-18,Activo
+CUS000330,Sebastián,Ramírez,Sebastián Ramírez,Male,2000-12-25,25,sebastian.ramirez330@outlook.com,+54 9 351 7425930,Córdoba,Córdoba,Retail,Bronze,2024-09-08,Activo
+CUS000331,Manuel,Sánchez,Manuel Sánchez,Male,2008-03-02,18,manuel.sanchez331@gmail.com,+54 9 353 7417252,Villa María,Córdoba,Retail,Bronze,2026-07-01,Activo
+CUS000332,Sebastián,Ruiz,Sebastián Ruiz,Male,2002-04-30,24,sebastian.ruiz332@outlook.com,+54 9 351 4016809,Córdoba,Córdoba,Retail,Silver,2024-10-25,Activo
+CUS000333,Carolina,Rodríguez,Carolina Rodríguez,Female,1993-11-24,32,carolina.rodriguez333@hotmail.com,+54 9 351 3678059,Córdoba,Córdoba,Retail,Silver,2024-12-20,Activo
+CUS000334,Ana,Vega,Ana Vega,Female,1971-04-07,55,ana.vega334@yahoo.com.ar,+54 9 3541 6952633,Villa Carlos Paz,Córdoba,Business,Platinum,2025-03-25,Activo
+CUS000335,Daniela,Herrera,Daniela Herrera,Female,1980-02-10,46,daniela.herrera335@outlook.com,+54 9 3564 1473227,San Francisco,Córdoba,Retail,Bronze,2026-07-10,Activo
+CUS000336,Santiago,Herrera,Santiago Herrera,Male,1968-06-20,58,santiago.herrera336@hotmail.com,+54 9 353 9228157,Villa María,Córdoba,Retail,Bronze,2024-10-05,Activo
+CUS000337,Juan,Benítez,Juan Benítez,Male,1994-06-18,32,juan.benitez337@hotmail.com,+54 9 351 3189251,Córdoba,Córdoba,Retail,Bronze,2022-01-02,Activo
+CUS000338,Diego,Rodríguez,Diego Rodríguez,Male,1953-07-19,72,diego.rodriguez338@hotmail.com,+54 9 358 2860938,Río Cuarto,Córdoba,Business,Gold,2022-10-30,Activo
+CUS000339,Pablo,Ortiz,Pablo Ortiz,Male,1987-01-26,39,pablo.ortiz339@outlook.com,+54 9 351 6412383,Córdoba,Córdoba,Retail,Bronze,2025-04-15,Activo
+CUS000340,Sebastián,Suárez,Sebastián Suárez,Male,1980-01-17,46,sebastian.suarez340@outlook.com,+54 9 3564 4745298,San Francisco,Córdoba,Retail,Silver,2022-12-23,Activo
+CUS000341,Gabriela,Martínez,Gabriela Martínez,Female,1967-07-11,59,gabriela.martinez341@yahoo.com.ar,+54 9 351 1543292,Córdoba,Córdoba,Retail,Bronze,2026-02-01,Activo
+CUS000342,Leandro,Sánchez,Leandro Sánchez,Male,2002-04-26,24,leandro.sanchez342@hotmail.com,+54 9 3525 6556084,Jesús María,Córdoba,Retail,Bronze,2022-08-02,Activo
+CUS000343,Mateo,Suárez,Mateo Suárez,Male,1959-07-17,66,mateo.suarez343@outlook.com,+54 9 358 8493206,Río Cuarto,Córdoba,Retail,Bronze,2025-12-22,Activo
+CUS000344,Pablo,Romero,Pablo Romero,Male,1961-04-10,65,pablo.romero344@yahoo.com.ar,+54 9 351 8352113,Córdoba,Córdoba,Retail,Platinum,2026-01-15,Activo
+CUS000345,Sebastián,Torres,Sebastián Torres,Male,1983-02-03,43,sebastian.torres345@yahoo.com.ar,+54 9 351 4784650,Córdoba,Córdoba,Retail,Bronze,2025-01-23,Activo
+CUS000346,Facundo,González,Facundo González,Male,1980-03-04,46,facundo.gonzalez346@gmail.com,+54 9 3525 6734590,Jesús María,Córdoba,Retail,Bronze,2023-06-19,Activo
+CUS000347,Alejandro,Fernández,Alejandro Fernández,Male,1981-11-24,44,alejandro.fernandez347@yahoo.com.ar,+54 9 3543 1519979,Villa Allende,Córdoba,Retail,Silver,2025-05-01,Activo
+CUS000348,Andrés,Pérez,Andrés Pérez,Male,1956-05-20,70,andres.perez348@hotmail.com,+54 9 351 7866576,Córdoba,Córdoba,Retail,Silver,2022-07-27,Activo
+CUS000349,Franco,Molina,Franco Molina,Male,1976-11-01,49,franco.molina349@gmail.com,+54 9 351 7591805,Córdoba,Córdoba,Retail,Gold,2023-09-02,Activo
+CUS000350,Florencia,González,Florencia González,Female,1989-12-10,36,florencia.gonzalez350@yahoo.com.ar,+54 9 351 4349987,Córdoba,Córdoba,Retail,Bronze,2022-06-29,Activo
+CUS000351,Lucas,Acosta,Lucas Acosta,Male,1961-12-10,64,lucas.acosta351@yahoo.com.ar,+54 9 3541 9205682,Villa Carlos Paz,Córdoba,Business,Bronze,2023-09-24,Activo
+CUS000352,Federico,Pérez,Federico Pérez,Male,1984-11-12,41,federico.perez352@yahoo.com.ar,+54 9 351 1748547,Córdoba,Córdoba,Retail,Bronze,2024-02-21,Activo
+CUS000353,Carolina,Herrera,Carolina Herrera,Female,1957-02-09,69,carolina.herrera353@gmail.com,+54 9 3564 2437930,San Francisco,Córdoba,Retail,Silver,2022-11-06,Activo
+CUS000354,Natalia,Sánchez,Natalia Sánchez,Female,2001-03-31,25,natalia.sanchez354@yahoo.com.ar,+54 9 3541 9984440,Villa Carlos Paz,Córdoba,Retail,Gold,2022-05-05,Activo
+CUS000355,Tomás,Acosta,Tomás Acosta,Male,1978-05-23,48,tomas.acosta355@gmail.com,+54 9 351 9423864,Córdoba,Córdoba,Retail,Bronze,2022-06-11,Activo
+CUS000356,Leandro,Martínez,Leandro Martínez,Male,1962-05-16,64,leandro.martinez356@hotmail.com,+54 9 351 4554926,Córdoba,Córdoba,Retail,Bronze,2026-03-31,Activo
+CUS000357,Victoria,Gómez,Victoria Gómez,Female,2007-11-07,18,victoria.gomez357@outlook.com,+54 9 3541 6364506,Villa Carlos Paz,Córdoba,Business,Gold,2022-10-30,Activo
+CUS000358,Julieta,Medina,Julieta Medina,Female,1987-03-25,39,julieta.medina358@outlook.com,+54 9 351 9718920,Córdoba,Córdoba,Retail,Gold,2025-02-04,Activo
+CUS000359,Leandro,Herrera,Leandro Herrera,Male,1998-06-18,28,leandro.herrera359@yahoo.com.ar,+54 9 351 3510581,Córdoba,Córdoba,Retail,Silver,2026-05-20,Activo
+CUS000360,Nicolás,López,Nicolás López,Male,2002-01-23,24,nicolas.lopez360@outlook.com,+54 9 351 9986438,Córdoba,Córdoba,Business,Gold,2026-05-16,Activo
+CUS000361,Micaela,Herrera,Micaela Herrera,Female,2006-03-19,20,micaela.herrera361@outlook.com,+54 9 351 7760781,Córdoba,Córdoba,Retail,Silver,2024-08-26,Activo
+CUS000362,Martín,Torres,Martín Torres,Male,1981-04-27,45,martin.torres362@yahoo.com.ar,+54 9 351 5506097,Córdoba,Córdoba,Business,Bronze,2025-11-15,Activo
+CUS000363,Facundo,Díaz,Facundo Díaz,Male,1976-09-24,49,facundo.diaz363@gmail.com,+54 9 3541 4824490,Villa Carlos Paz,Córdoba,Retail,Platinum,2024-10-03,Activo
+CUS000364,Paula,Romero,Paula Romero,Female,1988-12-20,37,paula.romero364@hotmail.com,+54 9 358 8410774,Río Cuarto,Córdoba,Retail,Gold,2025-05-23,Activo
+CUS000365,Manuel,Ruiz,Manuel Ruiz,Male,1956-08-15,69,manuel.ruiz365@gmail.com,+54 9 3541 6219779,Villa Carlos Paz,Córdoba,Retail,Bronze,2024-11-21,Activo
+CUS000366,Manuel,Herrera,Manuel Herrera,Male,1954-03-06,72,manuel.herrera366@hotmail.com,+54 9 351 1966829,Córdoba,Córdoba,Retail,Bronze,2022-12-22,Activo
+CUS000367,Joaquín,Romero,Joaquín Romero,Male,1984-08-17,41,joaquin.romero367@gmail.com,+54 9 353 1512765,Villa María,Córdoba,Retail,Bronze,2024-08-08,Activo
+CUS000368,Micaela,Herrera,Micaela Herrera,Female,2001-01-16,25,micaela.herrera368@outlook.com,+54 9 351 2516524,Córdoba,Córdoba,Retail,Bronze,2023-12-18,Activo
+CUS000369,Natalia,Vega,Natalia Vega,Female,1970-10-22,55,natalia.vega369@hotmail.com,+54 9 358 5514473,Río Cuarto,Córdoba,Retail,Bronze,2023-03-30,Activo
+CUS000370,Juan,Acosta,Juan Acosta,Male,1963-06-14,63,juan.acosta370@gmail.com,+54 9 351 4754238,Córdoba,Córdoba,Retail,Silver,2025-08-18,Activo
+CUS000371,Carolina,Ramírez,Carolina Ramírez,Female,1985-05-10,41,carolina.ramirez371@hotmail.com,+54 9 353 8829893,Villa María,Córdoba,Retail,Bronze,2023-12-16,Activo
+CUS000372,Matías,López,Matías López,Male,1952-03-28,74,matias.lopez372@outlook.com,+54 9 3543 5742531,Villa Allende,Córdoba,Retail,Bronze,2024-11-13,Activo
+CUS000373,Carolina,Suárez,Carolina Suárez,Female,1980-10-01,45,carolina.suarez373@outlook.com,+54 9 351 4160157,Córdoba,Córdoba,Retail,Silver,2023-07-22,Activo
+CUS000374,Leandro,Torres,Leandro Torres,Male,1980-04-02,46,leandro.torres374@gmail.com,+54 9 351 9344531,Córdoba,Córdoba,Wholesale,Bronze,2025-10-26,Activo
+CUS000375,Julieta,Silva,Julieta Silva,Female,1954-10-01,71,julieta.silva375@hotmail.com,+54 9 3564 6757387,San Francisco,Córdoba,Retail,Bronze,2025-04-09,Activo
+CUS000376,Sebastián,Molina,Sebastián Molina,Male,1983-09-29,42,sebastian.molina376@hotmail.com,+54 9 351 4038955,Córdoba,Córdoba,Retail,Bronze,2024-11-04,Activo
+CUS000377,Alejandro,Vega,Alejandro Vega,Male,1968-01-02,58,alejandro.vega377@gmail.com,+54 9 3547 4728795,Alta Gracia,Córdoba,Retail,Silver,2025-10-24,Activo
+CUS000378,Paula,Ruiz,Paula Ruiz,Female,1974-12-16,51,paula.ruiz378@gmail.com,+54 9 351 8894293,Córdoba,Córdoba,Retail,Silver,2025-04-14,Activo
+CUS000379,Leandro,Fernández,Leandro Fernández,Male,1993-12-11,32,leandro.fernandez379@yahoo.com.ar,+54 9 353 9889215,Villa María,Córdoba,Retail,Bronze,2023-02-03,Activo
+CUS000380,Santiago,Gómez,Santiago Gómez,Male,1982-04-28,44,santiago.gomez380@yahoo.com.ar,+54 9 3543 3402902,Villa Allende,Córdoba,Retail,Silver,2024-04-18,Activo
+CUS000381,Sebastián,Álvarez,Sebastián Álvarez,Male,2008-03-11,18,sebastian.alvarez381@gmail.com,+54 9 351 1079079,Córdoba,Córdoba,Retail,Bronze,2022-12-29,Activo
+CUS000382,Matías,Vega,Matías Vega,Male,1965-10-17,60,matias.vega382@gmail.com,+54 9 3541 3171071,Villa Carlos Paz,Córdoba,Retail,Silver,2024-09-29,Activo
+CUS000383,Micaela,Torres,Micaela Torres,Female,1951-12-31,74,micaela.torres383@outlook.com,+54 9 353 1236174,Villa María,Córdoba,Business,Silver,2022-03-19,Activo
+CUS000384,Juan,Molina,Juan Molina,Male,1951-12-14,74,juan.molina384@hotmail.com,+54 9 3564 6777230,San Francisco,Córdoba,Retail,Bronze,2025-07-07,Activo
+CUS000385,Gabriela,Pérez,Gabriela Pérez,Female,1957-06-09,69,gabriela.perez385@outlook.com,+54 9 351 8649174,Córdoba,Córdoba,Retail,Silver,2022-04-04,Activo
+CUS000386,Camila,Álvarez,Camila Álvarez,Female,1995-07-23,30,camila.alvarez386@hotmail.com,+54 9 3564 7767788,San Francisco,Córdoba,Retail,Bronze,2024-01-06,Activo
+CUS000387,Joaquín,Silva,Joaquín Silva,Male,1953-07-19,72,joaquin.silva387@gmail.com,+54 9 353 7150383,Villa María,Córdoba,Retail,Silver,2025-04-22,Activo
+CUS000388,Carolina,Vega,Carolina Vega,Female,1999-07-22,26,carolina.vega388@gmail.com,+54 9 351 2813842,Córdoba,Córdoba,Retail,Bronze,2025-06-30,Activo
+CUS000389,Andrés,Flores,Andrés Flores,Male,1985-09-11,40,andres.flores389@yahoo.com.ar,+54 9 353 3569046,Villa María,Córdoba,Retail,Silver,2022-09-11,Activo
+CUS000390,Victoria,Molina,Victoria Molina,Female,1960-08-21,65,victoria.molina390@hotmail.com,+54 9 353 8026730,Villa María,Córdoba,Business,Bronze,2025-09-18,Activo
+CUS000391,Nicolás,Díaz,Nicolás Díaz,Male,1961-10-22,64,nicolas.diaz391@hotmail.com,+54 9 351 4351238,Córdoba,Córdoba,Retail,Gold,2026-05-27,Activo
+CUS000392,Pablo,Ortiz,Pablo Ortiz,Male,1988-05-04,38,pablo.ortiz392@yahoo.com.ar,+54 9 351 4484526,Córdoba,Córdoba,Retail,Bronze,2023-08-28,Activo
+CUS000393,María,Molina,María Molina,Female,1959-07-26,66,maria.molina393@yahoo.com.ar,+54 9 3541 3502229,Villa Carlos Paz,Córdoba,Wholesale,Silver,2022-08-15,Activo
+CUS000394,Valentina,Romero,Valentina Romero,Female,1972-04-26,54,valentina.romero394@outlook.com,+54 9 3543 5431282,Villa Allende,Córdoba,Retail,Bronze,2024-07-24,Activo
+CUS000395,Ana,Díaz,Ana Díaz,Female,1983-11-24,42,ana.diaz395@yahoo.com.ar,+54 9 358 2944497,Río Cuarto,Córdoba,Retail,Silver,2026-06-30,Activo
+CUS000396,Camila,Molina,Camila Molina,Female,1966-11-17,59,camila.molina396@yahoo.com.ar,+54 9 351 5501484,Córdoba,Córdoba,Business,Bronze,2023-11-05,Activo
+CUS000397,Mateo,López,Mateo López,Male,1987-07-15,38,mateo.lopez397@outlook.com,+54 9 3525 7471232,Jesús María,Córdoba,Retail,Bronze,2024-03-30,Activo
+CUS000398,Lucía,López,Lucía López,Female,1963-06-21,63,lucia.lopez398@hotmail.com,+54 9 3564 2740017,San Francisco,Córdoba,Retail,Silver,2025-11-26,Activo
+CUS000399,Gonzalo,Pérez,Gonzalo Pérez,Male,2006-06-04,20,gonzalo.perez399@gmail.com,+54 9 3541 3192032,Villa Carlos Paz,Córdoba,Retail,Bronze,2024-02-17,Activo
+CUS000400,Gonzalo,Rodríguez,Gonzalo Rodríguez,Male,1957-04-06,69,gonzalo.rodriguez400@gmail.com,+54 9 358 9804983,Río Cuarto,Córdoba,Retail,Silver,2023-06-20,Activo
+CUS000401,Diego,Benítez,Diego Benítez,Male,1998-07-06,28,diego.benitez401@gmail.com,+54 9 3564 8261982,San Francisco,Córdoba,Retail,Bronze,2025-11-10,Activo
+CUS000402,Julieta,Martínez,Julieta Martínez,Female,2001-09-02,24,julieta.martinez402@hotmail.com,+54 9 351 9482016,Córdoba,Córdoba,Business,Gold,2025-06-09,Activo
+CUS000403,Lucas,Vega,Lucas Vega,Male,1995-09-09,30,lucas.vega403@outlook.com,+54 9 351 1844744,Córdoba,Córdoba,Retail,Silver,2023-10-19,Activo
+CUS000404,Daniela,Fernández,Daniela Fernández,Female,1992-10-07,33,daniela.fernandez404@yahoo.com.ar,+54 9 3541 2476728,Villa Carlos Paz,Córdoba,Business,Bronze,2024-06-28,Activo
+CUS000405,Micaela,Silva,Micaela Silva,Female,1953-03-05,73,micaela.silva405@gmail.com,+54 9 351 1002847,Córdoba,Córdoba,Business,Silver,2022-07-30,Activo
+CUS000406,Facundo,Benítez,Facundo Benítez,Male,2002-01-11,24,facundo.benitez406@yahoo.com.ar,+54 9 358 6718584,Río Cuarto,Córdoba,Retail,Bronze,2023-02-28,Activo
+CUS000407,Antonella,Álvarez,Antonella Álvarez,Female,2001-11-01,24,antonella.alvarez407@yahoo.com.ar,+54 9 358 7095071,Río Cuarto,Córdoba,Retail,Bronze,2026-04-21,Activo
+CUS000408,Tomás,González,Tomás González,Male,1982-03-16,44,tomas.gonzalez408@outlook.com,+54 9 3541 9757456,Villa Carlos Paz,Córdoba,Retail,Bronze,2023-12-29,Activo
+CUS000409,Sebastián,Martínez,Sebastián Martínez,Male,1988-04-17,38,sebastian.martinez409@hotmail.com,+54 9 351 4146456,Córdoba,Córdoba,Retail,Gold,2022-08-08,Activo
+CUS000410,Martina,Ortiz,Martina Ortiz,Female,1981-11-24,44,martina.ortiz410@gmail.com,+54 9 3564 3067274,San Francisco,Córdoba,Retail,Bronze,2022-08-09,Activo
+CUS000411,Manuel,Martínez,Manuel Martínez,Male,1996-05-01,30,manuel.martinez411@gmail.com,+54 9 353 8261353,Villa María,Córdoba,Business,Bronze,2022-01-09,Activo
+CUS000412,Lucía,Ortiz,Lucía Ortiz,Female,2003-06-27,23,lucia.ortiz412@hotmail.com,+54 9 3564 2737347,San Francisco,Córdoba,Retail,Silver,2022-12-22,Activo
+CUS000413,Manuel,Torres,Manuel Torres,Male,1989-02-20,37,manuel.torres413@hotmail.com,+54 9 3547 5590177,Alta Gracia,Córdoba,Retail,Bronze,2025-06-01,Activo
+CUS000414,Camila,Martínez,Camila Martínez,Female,1988-08-10,37,camila.martinez414@outlook.com,+54 9 3564 6266549,San Francisco,Córdoba,Retail,Gold,2025-05-18,Activo
+CUS000415,Joaquín,Gómez,Joaquín Gómez,Male,2007-07-30,18,joaquin.gomez415@outlook.com,+54 9 351 3225862,Córdoba,Córdoba,Wholesale,Silver,2026-01-03,Activo
+CUS000416,Manuel,Medina,Manuel Medina,Male,1980-07-02,46,manuel.medina416@outlook.com,+54 9 351 9059269,Córdoba,Córdoba,Retail,Gold,2025-12-25,Activo
+CUS000417,Alejandro,Díaz,Alejandro Díaz,Male,1989-06-22,37,alejandro.diaz417@gmail.com,+54 9 353 7389943,Villa María,Córdoba,Retail,Silver,2022-01-27,Activo
+CUS000418,Lucía,Díaz,Lucía Díaz,Female,1974-01-22,52,lucia.diaz418@outlook.com,+54 9 3541 4422567,Villa Carlos Paz,Córdoba,Retail,Bronze,2022-10-27,Activo
+CUS000419,Nicolás,Castro,Nicolás Castro,Male,2001-12-27,24,nicolas.castro419@yahoo.com.ar,+54 9 3564 4986190,San Francisco,Córdoba,Retail,Silver,2023-04-05,Activo
+CUS000420,Martín,Torres,Martín Torres,Male,1986-05-08,40,martin.torres420@outlook.com,+54 9 3525 1902651,Jesús María,Córdoba,Retail,Bronze,2024-05-03,Activo
+CUS000421,Gonzalo,Sánchez,Gonzalo Sánchez,Male,2008-06-09,18,gonzalo.sanchez421@outlook.com,+54 9 3564 4296204,San Francisco,Córdoba,Retail,Platinum,2025-12-14,Activo
+CUS000422,Lucía,Molina,Lucía Molina,Female,1958-04-06,68,lucia.molina422@gmail.com,+54 9 3525 7328336,Jesús María,Córdoba,Retail,Bronze,2023-01-18,Activo
+CUS000423,Lucía,Herrera,Lucía Herrera,Female,1974-06-17,52,lucia.herrera423@hotmail.com,+54 9 351 1670091,Córdoba,Córdoba,Retail,Bronze,2022-01-12,Activo
+CUS000424,Laura,Molina,Laura Molina,Female,1978-08-07,47,laura.molina424@outlook.com,+54 9 3541 2222736,Villa Carlos Paz,Córdoba,Retail,Bronze,2024-10-01,Activo
+CUS000425,Lucía,Benítez,Lucía Benítez,Female,1957-09-12,68,lucia.benitez425@yahoo.com.ar,+54 9 353 7768215,Villa María,Córdoba,Retail,Bronze,2026-05-30,Activo
+CUS000426,Paula,Álvarez,Paula Álvarez,Female,1983-12-13,42,paula.alvarez426@yahoo.com.ar,+54 9 351 1147701,Córdoba,Córdoba,Retail,Bronze,2023-08-25,Activo
+CUS000427,Laura,Castro,Laura Castro,Female,1973-06-15,53,laura.castro427@outlook.com,+54 9 358 7398370,Río Cuarto,Córdoba,Business,Gold,2022-03-23,Activo
+CUS000428,Romina,Silva,Romina Silva,Female,1976-12-14,49,romina.silva428@outlook.com,+54 9 3547 9628674,Alta Gracia,Córdoba,Retail,Bronze,2022-02-20,Activo
+CUS000429,Martina,Álvarez,Martina Álvarez,Female,1997-09-07,28,martina.alvarez429@hotmail.com,+54 9 3525 9945709,Jesús María,Córdoba,Retail,Bronze,2022-06-18,Activo
+CUS000430,Joaquín,Molina,Joaquín Molina,Male,1989-08-21,36,joaquin.molina430@yahoo.com.ar,+54 9 351 2209981,Córdoba,Córdoba,Retail,Bronze,2022-08-01,Activo
+CUS000431,Paula,Rodríguez,Paula Rodríguez,Female,1959-06-07,67,paula.rodriguez431@outlook.com,+54 9 351 2181822,Córdoba,Córdoba,Retail,Bronze,2022-05-31,Activo
+CUS000432,Julieta,Flores,Julieta Flores,Female,2008-02-13,18,julieta.flores432@gmail.com,+54 9 351 7534756,Córdoba,Córdoba,Retail,Bronze,2024-04-08,Activo
+CUS000433,Leandro,Fernández,Leandro Fernández,Male,2004-02-13,22,leandro.fernandez433@gmail.com,+54 9 3564 7001212,San Francisco,Córdoba,Business,Bronze,2022-04-04,Activo
+CUS000434,Facundo,Castro,Facundo Castro,Male,1959-05-05,67,facundo.castro434@yahoo.com.ar,+54 9 3564 7399057,San Francisco,Córdoba,Retail,Silver,2023-07-31,Activo
+CUS000435,Romina,Sánchez,Romina Sánchez,Female,1963-10-25,62,romina.sanchez435@outlook.com,+54 9 351 3417186,Córdoba,Córdoba,Retail,Gold,2026-03-10,Activo
+CUS000436,Pablo,González,Pablo González,Male,2001-03-28,25,pablo.gonzalez436@gmail.com,+54 9 351 1084386,Córdoba,Córdoba,Retail,Bronze,2025-02-10,Activo
+CUS000437,Lucas,Díaz,Lucas Díaz,Male,1970-06-05,56,lucas.diaz437@outlook.com,+54 9 3564 4552356,San Francisco,Córdoba,Retail,Silver,2026-03-13,Activo
+CUS000438,Lucía,Pérez,Lucía Pérez,Female,1971-05-22,55,lucia.perez438@hotmail.com,+54 9 3541 2923047,Villa Carlos Paz,Córdoba,Retail,Silver,2025-06-17,Activo
+CUS000439,Alejandro,Flores,Alejandro Flores,Male,2000-11-22,25,alejandro.flores439@gmail.com,+54 9 351 5205840,Córdoba,Córdoba,Retail,Silver,2022-05-30,Activo
+CUS000440,Paula,Ruiz,Paula Ruiz,Female,1963-01-31,63,paula.ruiz440@gmail.com,+54 9 358 5783807,Río Cuarto,Córdoba,Retail,Gold,2025-10-06,Activo
+CUS000441,Antonella,Álvarez,Antonella Álvarez,Female,2006-11-16,19,antonella.alvarez441@hotmail.com,+54 9 351 7115185,Córdoba,Córdoba,Retail,Gold,2025-09-12,Activo
+CUS000442,Paula,Sánchez,Paula Sánchez,Female,1971-06-15,55,paula.sanchez442@yahoo.com.ar,+54 9 3564 5641917,San Francisco,Córdoba,Business,Bronze,2025-12-29,Activo
+CUS000443,Sebastián,Flores,Sebastián Flores,Male,1991-07-15,34,sebastian.flores443@yahoo.com.ar,+54 9 3541 2825908,Villa Carlos Paz,Córdoba,Retail,Silver,2024-01-05,Activo
+CUS000444,Santiago,Medina,Santiago Medina,Male,1969-03-15,57,santiago.medina444@gmail.com,+54 9 3564 2265001,San Francisco,Córdoba,Business,Gold,2023-06-24,Activo
+CUS000445,Matías,Herrera,Matías Herrera,Male,1987-12-05,38,matias.herrera445@gmail.com,+54 9 358 5372416,Río Cuarto,Córdoba,Retail,Platinum,2026-04-25,Activo
+CUS000446,Camila,Ruiz,Camila Ruiz,Female,1986-10-17,39,camila.ruiz446@outlook.com,+54 9 3547 3246154,Alta Gracia,Córdoba,Retail,Bronze,2023-04-03,Activo
+CUS000447,Agustina,González,Agustina González,Female,1973-01-04,53,agustina.gonzalez447@hotmail.com,+54 9 3543 9625782,Villa Allende,Córdoba,Retail,Bronze,2026-07-10,Activo
+CUS000448,Matías,Molina,Matías Molina,Male,1964-09-11,61,matias.molina448@outlook.com,+54 9 3564 1678132,San Francisco,Córdoba,Retail,Bronze,2026-02-16,Activo
+CUS000449,Florencia,Sánchez,Florencia Sánchez,Female,1955-06-03,71,florencia.sanchez449@outlook.com,+54 9 351 7511121,Córdoba,Córdoba,Retail,Bronze,2025-10-01,Activo
+CUS000450,Paula,López,Paula López,Female,1998-05-10,28,paula.lopez450@outlook.com,+54 9 3541 3916715,Villa Carlos Paz,Córdoba,Retail,Bronze,2025-07-21,Activo
+CUS000451,Lucas,Benítez,Lucas Benítez,Male,1974-02-24,52,lucas.benitez451@hotmail.com,+54 9 3543 9663280,Villa Allende,Córdoba,Retail,Silver,2024-02-10,Activo
+CUS000452,Micaela,Castro,Micaela Castro,Female,1952-03-04,74,micaela.castro452@yahoo.com.ar,+54 9 3547 3778404,Alta Gracia,Córdoba,Retail,Bronze,2024-10-24,Activo
+CUS000453,Camila,Pérez,Camila Pérez,Female,1965-09-12,60,camila.perez453@gmail.com,+54 9 358 4864570,Río Cuarto,Córdoba,Retail,Bronze,2024-01-12,Activo
+CUS000454,Micaela,Acosta,Micaela Acosta,Female,1970-06-26,56,micaela.acosta454@yahoo.com.ar,+54 9 351 1376582,Córdoba,Córdoba,Retail,Bronze,2025-04-24,Activo
+CUS000455,Santiago,Suárez,Santiago Suárez,Male,1997-07-28,28,santiago.suarez455@hotmail.com,+54 9 3547 1938047,Alta Gracia,Córdoba,Retail,Gold,2022-03-22,Activo
+CUS000456,Julieta,Castro,Julieta Castro,Female,2002-02-22,24,julieta.castro456@outlook.com,+54 9 351 2438621,Córdoba,Córdoba,Retail,Silver,2025-07-29,Activo
+CUS000457,Micaela,Pérez,Micaela Pérez,Female,1971-04-06,55,micaela.perez457@hotmail.com,+54 9 358 9569884,Río Cuarto,Córdoba,Retail,Silver,2024-04-21,Activo
+CUS000458,Antonella,Castro,Antonella Castro,Female,2004-07-25,21,antonella.castro458@yahoo.com.ar,+54 9 351 3218169,Córdoba,Córdoba,Retail,Bronze,2022-05-21,Activo
+CUS000459,Manuel,Molina,Manuel Molina,Male,1989-03-29,37,manuel.molina459@hotmail.com,+54 9 358 8983760,Río Cuarto,Córdoba,Business,Silver,2022-11-03,Activo
+CUS000460,Alejandro,Benítez,Alejandro Benítez,Male,1962-02-14,64,alejandro.benitez460@hotmail.com,+54 9 353 1020136,Villa María,Córdoba,Business,Silver,2022-07-10,Activo
+CUS000461,Manuel,Ramírez,Manuel Ramírez,Male,1984-10-22,41,manuel.ramirez461@yahoo.com.ar,+54 9 3564 4850140,San Francisco,Córdoba,Business,Bronze,2022-03-30,Activo
+CUS000462,Pablo,Herrera,Pablo Herrera,Male,2003-04-08,23,pablo.herrera462@outlook.com,+54 9 351 9005101,Córdoba,Córdoba,Retail,Gold,2022-07-20,Activo
+CUS000463,Laura,Medina,Laura Medina,Female,1988-03-29,38,laura.medina463@gmail.com,+54 9 351 9766777,Córdoba,Córdoba,Retail,Bronze,2023-06-12,Activo
+CUS000464,Diego,Ramírez,Diego Ramírez,Male,1984-01-30,42,diego.ramirez464@outlook.com,+54 9 351 5383935,Córdoba,Córdoba,Business,Bronze,2022-08-07,Activo
+CUS000465,Carolina,Molina,Carolina Molina,Female,1987-03-28,39,carolina.molina465@yahoo.com.ar,+54 9 351 3998417,Córdoba,Córdoba,Retail,Silver,2026-03-27,Activo
+CUS000466,Gabriela,Herrera,Gabriela Herrera,Female,1982-06-22,44,gabriela.herrera466@hotmail.com,+54 9 3564 2997927,San Francisco,Córdoba,Retail,Bronze,2026-05-05,Activo
+CUS000467,Mateo,López,Mateo López,Male,1970-10-27,55,mateo.lopez467@outlook.com,+54 9 351 1873301,Córdoba,Córdoba,Retail,Platinum,2024-11-07,Activo
+CUS000468,Sofía,Martínez,Sofía Martínez,Female,1993-11-23,32,sofia.martinez468@gmail.com,+54 9 351 5413951,Córdoba,Córdoba,Retail,Bronze,2025-05-14,Activo
+CUS000469,Julieta,Torres,Julieta Torres,Female,2006-08-30,19,julieta.torres469@gmail.com,+54 9 353 3940561,Villa María,Córdoba,Retail,Bronze,2025-09-05,Activo
+CUS000470,Agustina,Díaz,Agustina Díaz,Female,1969-01-19,57,agustina.diaz470@hotmail.com,+54 9 3541 3843451,Villa Carlos Paz,Córdoba,Retail,Bronze,2022-03-10,Activo
+CUS000471,Mateo,Fernández,Mateo Fernández,Male,1976-05-02,50,mateo.fernandez471@yahoo.com.ar,+54 9 351 7802338,Córdoba,Córdoba,Retail,Bronze,2026-05-16,Activo
+CUS000472,Lucas,Fernández,Lucas Fernández,Male,2000-11-20,25,lucas.fernandez472@outlook.com,+54 9 3564 6829664,San Francisco,Córdoba,Wholesale,Bronze,2023-08-06,Activo
+CUS000473,Joaquín,Flores,Joaquín Flores,Male,1987-10-27,38,joaquin.flores473@hotmail.com,+54 9 351 7830585,Córdoba,Córdoba,Retail,Silver,2025-03-23,Activo
+CUS000474,Paula,López,Paula López,Female,1997-08-18,28,paula.lopez474@outlook.com,+54 9 3547 8428425,Alta Gracia,Córdoba,Wholesale,Silver,2023-06-12,Activo
+CUS000475,Diego,Vega,Diego Vega,Male,1992-09-29,33,diego.vega475@gmail.com,+54 9 353 9086117,Villa María,Córdoba,Retail,Bronze,2025-10-27,Activo
+CUS000476,Tomás,Molina,Tomás Molina,Male,1972-03-17,54,tomas.molina476@outlook.com,+54 9 351 9665502,Córdoba,Córdoba,Retail,Silver,2026-06-27,Activo
+CUS000477,Gabriela,Fernández,Gabriela Fernández,Female,1987-05-16,39,gabriela.fernandez477@outlook.com,+54 9 3564 2275551,San Francisco,Córdoba,Retail,Bronze,2025-10-11,Activo
+CUS000478,Martina,Herrera,Martina Herrera,Female,1975-09-21,50,martina.herrera478@hotmail.com,+54 9 3525 9371819,Jesús María,Córdoba,Retail,Bronze,2023-01-10,Activo
+CUS000479,Carolina,Gómez,Carolina Gómez,Female,1972-02-22,54,carolina.gomez479@outlook.com,+54 9 3541 3617171,Villa Carlos Paz,Córdoba,Retail,Bronze,2023-02-20,Activo
+CUS000480,Micaela,Castro,Micaela Castro,Female,1952-03-05,74,micaela.castro480@gmail.com,+54 9 3541 9091518,Villa Carlos Paz,Córdoba,Retail,Bronze,2026-04-15,Activo
+CUS000481,Matías,Romero,Matías Romero,Male,1995-08-12,30,matias.romero481@outlook.com,+54 9 3543 7675310,Villa Allende,Córdoba,Retail,Silver,2023-01-10,Activo
+CUS000482,Victoria,Acosta,Victoria Acosta,Female,2000-02-04,26,victoria.acosta482@yahoo.com.ar,+54 9 353 3932663,Villa María,Córdoba,Retail,Bronze,2022-03-08,Activo
+CUS000483,Paula,Ortiz,Paula Ortiz,Female,1952-05-02,74,paula.ortiz483@yahoo.com.ar,+54 9 358 2690268,Río Cuarto,Córdoba,Retail,Silver,2022-01-25,Activo
+CUS000484,Romina,Romero,Romina Romero,Female,1972-11-08,53,romina.romero484@outlook.com,+54 9 353 7139188,Villa María,Córdoba,Retail,Bronze,2023-07-06,Activo
+CUS000485,Florencia,Ruiz,Florencia Ruiz,Female,1987-07-09,39,florencia.ruiz485@hotmail.com,+54 9 353 4834713,Villa María,Córdoba,Retail,Silver,2023-07-27,Activo
+CUS000486,Alejandro,Ramírez,Alejandro Ramírez,Male,1985-10-01,40,alejandro.ramirez486@hotmail.com,+54 9 351 8935405,Córdoba,Córdoba,Retail,Bronze,2023-02-06,Activo
+CUS000487,Agustina,Medina,Agustina Medina,Female,1979-11-27,46,agustina.medina487@outlook.com,+54 9 353 1800429,Villa María,Córdoba,Retail,Silver,2026-05-28,Activo
+CUS000488,Carolina,Acosta,Carolina Acosta,Female,2008-02-02,18,carolina.acosta488@outlook.com,+54 9 351 5358202,Córdoba,Córdoba,Retail,Silver,2022-07-17,Activo
+CUS000489,Franco,Ruiz,Franco Ruiz,Male,1953-05-11,73,franco.ruiz489@hotmail.com,+54 9 351 3928275,Córdoba,Córdoba,Wholesale,Bronze,2024-04-23,Activo
+CUS000490,Agustina,Acosta,Agustina Acosta,Female,1991-09-05,34,agustina.acosta490@outlook.com,+54 9 351 8780468,Córdoba,Córdoba,Retail,Bronze,2022-06-10,Activo
+CUS000491,Paula,Ramírez,Paula Ramírez,Female,2008-03-19,18,paula.ramirez491@gmail.com,+54 9 358 2327277,Río Cuarto,Córdoba,Retail,Bronze,2025-06-08,Activo
+CUS000492,Gabriela,Ortiz,Gabriela Ortiz,Female,1975-07-30,50,gabriela.ortiz492@outlook.com,+54 9 358 8464156,Río Cuarto,Córdoba,Retail,Gold,2025-05-24,Activo
+CUS000493,Manuel,Flores,Manuel Flores,Male,1988-09-20,37,manuel.flores493@gmail.com,+54 9 351 3097821,Córdoba,Córdoba,Retail,Silver,2022-12-09,Activo
+CUS000494,Lucas,Gómez,Lucas Gómez,Male,1966-07-22,59,lucas.gomez494@gmail.com,+54 9 351 8938740,Córdoba,Córdoba,Retail,Bronze,2024-03-24,Activo
+CUS000495,Sofía,López,Sofía López,Female,1975-02-16,51,sofia.lopez495@yahoo.com.ar,+54 9 351 6190378,Córdoba,Córdoba,Retail,Silver,2025-06-19,Activo
+CUS000496,Camila,Martínez,Camila Martínez,Female,1998-11-02,27,camila.martinez496@outlook.com,+54 9 351 6455972,Córdoba,Córdoba,Business,Bronze,2022-12-16,Activo
+CUS000497,Franco,Medina,Franco Medina,Male,1991-06-28,35,franco.medina497@hotmail.com,+54 9 3525 8659527,Jesús María,Córdoba,Retail,Silver,2022-10-04,Activo
+CUS000498,Manuel,Suárez,Manuel Suárez,Male,1999-06-21,27,manuel.suarez498@yahoo.com.ar,+54 9 3547 4810582,Alta Gracia,Córdoba,Retail,Bronze,2023-09-27,Activo
+CUS000499,Carolina,Martínez,Carolina Martínez,Female,1978-10-25,47,carolina.martinez499@hotmail.com,+54 9 351 6769431,Córdoba,Córdoba,Retail,Bronze,2022-01-22,Activo
+CUS000500,Sebastián,Vega,Sebastián Vega,Male,1994-05-19,32,sebastian.vega500@yahoo.com.ar,+54 9 351 5914425,Córdoba,Córdoba,Retail,Silver,2023-09-06,Activo

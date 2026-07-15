@@ -1,0 +1,17 @@
+salesperson_id,first_name,last_name,full_name,email,store_id,store_name,hire_date,sales_target_ars,commission_pct,status
+SP0001,Daniela,Fernández,Daniela Fernández,daniela.fernandez.sp0001@juneretail.com,ST001,Nueva Córdoba,2021-02-21,19500000,1.5,Activo
+SP0002,Nicolás,Romero,Nicolás Romero,nicolas.romero.sp0002@juneretail.com,ST001,Nueva Córdoba,2021-10-13,19500000,1.0,Activo
+SP0003,Pablo,Medina,Pablo Medina,pablo.medina.sp0003@juneretail.com,ST001,Nueva Córdoba,2021-06-28,17000000,1.75,Activo
+SP0004,Juan,Gómez,Juan Gómez,juan.gomez.sp0004@juneretail.com,ST001,Nueva Córdoba,2021-07-11,11000000,1.25,Activo
+SP0005,Julieta,Vega,Julieta Vega,julieta.vega.sp0005@juneretail.com,ST002,General Paz,2021-02-24,16500000,1.25,Activo
+SP0006,Victoria,Medina,Victoria Medina,victoria.medina.sp0006@juneretail.com,ST002,General Paz,2023-05-10,11500000,1.75,Activo
+SP0007,Agustina,Díaz,Agustina Díaz,agustina.diaz.sp0007@juneretail.com,ST002,General Paz,2025-07-16,8000000,1.25,Activo
+SP0008,Victoria,Castro,Victoria Castro,victoria.castro.sp0008@juneretail.com,ST002,General Paz,2022-11-28,12000000,1.25,Activo
+SP0009,Valentina,Torres,Valentina Torres,valentina.torres.sp0009@juneretail.com,ST003,Cerro de las Rosas,2021-07-29,9000000,1.75,Activo
+SP0010,Lucas,Ruiz,Lucas Ruiz,lucas.ruiz.sp0010@juneretail.com,ST003,Cerro de las Rosas,2025-10-02,13500000,2.0,Activo
+SP0011,Camila,Pérez,Camila Pérez,camila.perez.sp0011@juneretail.com,ST003,Cerro de las Rosas,2025-02-03,15000000,2.0,Activo
+SP0012,Lucas,Herrera,Lucas Herrera,lucas.herrera.sp0012@juneretail.com,ST003,Cerro de las Rosas,2021-06-11,16500000,1.5,Activo
+SP0013,Daniela,Vega,Daniela Vega,daniela.vega.sp0013@juneretail.com,ST004,Villa Allende,2025-12-19,13500000,2.0,Activo
+SP0014,Valentina,Rodríguez,Valentina Rodríguez,valentina.rodriguez.sp0014@juneretail.com,ST004,Villa Allende,2021-04-04,18500000,1.25,Activo
+SP0015,Federico,Rodríguez,Federico Rodríguez,federico.rodriguez.sp0015@juneretail.com,ST004,Villa Allende,2025-10-18,11500000,1.0,Activo
+SP0016,Carolina,Díaz,Carolina Díaz,carolina.diaz.sp0016@juneretail.com,ST004,Villa Allende,2023-07-18,18000000,1.5,Activo

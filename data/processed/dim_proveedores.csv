@@ -1,0 +1,9 @@
+supplier_id,supplier_name,contact_name,email,phone,country,supplier_type,currency,status
+SUP001,Tech Distribution SA,Juan Pérez,jperez@techdistribution.com,54 351 4001001,Argentina,Nacional,ARS,Activo
+SUP002,Global Electronics SRL,Laura Gómez,lgomez@globalelectronics.com,54 351 4001002,Argentina,Nacional,ARS,Activo
+SUP003,June Home Supply,Martín Fernández,mfernandez@junehome.com,54 351 4001003,Argentina,Nacional,ARS,Activo
+SUP004,Toy World Imports,Carlos Díaz,cdiaz@toyworld.com,54 351 4001004,Brasil,Internacional,USD,Activo
+SUP005,Smart Devices Argentina,Sofía Romero,sromero@smartdevices.com,54 351 4001005,Argentina,Nacional,ARS,Activo
+SUP006,Digital Solutions SA,Nicolás Ruiz,nruiz@digitalsolutions.com,54 351 4001006,Argentina,Nacional,ARS,Activo
+SUP007,Fashion Manufacturing,Valentina López,vlopez@fashionmfg.com,54 351 4001007,Argentina,Nacional,ARS,Activo
+SUP008,Premium Imports Ltd.,Diego Castro,dcastro@premiumimports.com,54 351 4001008,Chile,Internacional,USD,Activo

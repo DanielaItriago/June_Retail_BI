@@ -1,0 +1,5 @@
+category_id,margin_pct,tax_rate,discount_limit
+CAT001,30,21,10
+CAT002,45,21,15
+CAT003,70,21,20
+CAT004,55,21,15

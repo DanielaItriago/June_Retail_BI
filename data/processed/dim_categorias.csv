@@ -1,0 +1,5 @@
+category_id,category_name,description,manager,status
+CAT001,Electrónica,Productos tecnológicos y electrónicos,Tecnología,Activa
+CAT002,Hogar,Muebles y artículos para el hogar,Hogar,Activa
+CAT003,Indumentaria,Ropa y accesorios,Moda,Activa
+CAT004,Juguetes,Juguetes y entretenimiento,Infantil,Activa

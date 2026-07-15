@@ -1,0 +1,22 @@
+subcategory_id,category_id,subcategory_name,description,status
+SUB001,CAT001,Notebooks,Computadoras portátiles,Activa
+SUB002,CAT001,Monitores,Monitores y pantallas,Activa
+SUB003,CAT001,Periféricos,"Mouse, teclados y webcams",Activa
+SUB004,CAT001,Audio,Parlantes y auriculares,Activa
+SUB005,CAT001,Smartphones,Teléfonos móviles,Activa
+SUB006,CAT002,Escritorios,Escritorios de oficina,Activa
+SUB007,CAT002,Sillas,Sillas de oficina y hogar,Activa
+SUB008,CAT002,Sofás,Sofás y sillones,Activa
+SUB009,CAT002,Bibliotecas,Bibliotecas y estanterías,Activa
+SUB010,CAT002,Iluminación,Lámparas y luces,Activa
+SUB011,CAT002,Organización,Organizadores y cajoneras,Activa
+SUB012,CAT003,Remeras,Remeras de vestir,Activa
+SUB013,CAT003,Camperas,Camperas y abrigos,Activa
+SUB014,CAT003,Jeans,Pantalones de jean,Activa
+SUB015,CAT003,Calzado,Zapatillas y zapatos,Activa
+SUB016,CAT003,Accesorios,"Mochilas, gorras y cinturones",Activa
+SUB017,CAT004,Construcción,Bloques y construcción,Activa
+SUB018,CAT004,Muñecas,Muñecas y accesorios,Activa
+SUB019,CAT004,Vehículos,Autos y pistas,Activa
+SUB020,CAT004,Juegos de Mesa,Juegos familiares,Activa
+SUB021,CAT004,Deportivos,Pelotas y juegos deportivos,Activa

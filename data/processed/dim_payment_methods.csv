@@ -1,0 +1,9 @@
+payment_method_id,payment_method,category,installments,processing_fee_pct,status
+PM001,Cash,Cash,1,0.0,Active
+PM002,Debit Card,Card,1,1.2,Active
+PM003,Visa Credit,Credit Card,1,2.5,Active
+PM004,Mastercard Credit,Credit Card,3,3.2,Active
+PM005,Bank Transfer,Transfer,1,0.8,Active
+PM006,Mercado Pago,Digital Wallet,1,2.9,Active
+PM007,MODO,Digital Wallet,1,2.2,Active
+PM008,American Express,Credit Card,6,4.0,Active

@@ -1,0 +1,7 @@
+store_id,store_name,city,province,channel,manager,status
+ST001,Nueva Córdoba,Córdoba,Córdoba,Tienda Física,Ana Martínez,Activa
+ST002,General Paz,Córdoba,Córdoba,Tienda Física,Pablo Suárez,Activa
+ST003,Cerro de las Rosas,Córdoba,Córdoba,Tienda Física,Lucía Herrera,Activa
+ST004,Villa Allende,Villa Allende,Córdoba,Tienda Física,Javier Morales,Activa
+EC001,Ecommerce,Online,Online,Ecommerce,Camila Torres,Activa
+WH001,Centro de Distribución,Córdoba,Córdoba,Depósito,Ricardo Gómez,Activa

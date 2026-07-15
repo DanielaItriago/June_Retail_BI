@@ -1,0 +1,13 @@
+brand_id,brand_name,category_id,country,status
+BR001,Lenovo,CAT001,China,Activa
+BR002,HP,CAT001,Estados Unidos,Activa
+BR003,Samsung,CAT001,Corea del Sur,Activa
+BR004,Logitech,CAT001,Suiza,Activa
+BR005,JBL,CAT001,Estados Unidos,Activa
+BR006,Kingston,CAT001,Estados Unidos,Activa
+BR007,June Home,CAT002,Argentina,Activa
+BR008,June Wear,CAT003,Argentina,Activa
+BR009,LEGO,CAT004,Dinamarca,Activa
+BR010,Mattel,CAT004,Estados Unidos,Activa
+BR011,Hasbro,CAT004,Estados Unidos,Activa
+BR012,Hot Wheels,CAT004,Estados Unidos,Activa
